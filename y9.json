@@ -1,72 +1,15 @@
 {
   "student": "y9",
-  "date": "2026-11-25",
-  "day": "WED",
-  "tag": "R18.3",
-  "title": "DailyXP · WED 2026-11-25",
+  "date": "2026-12-01",
+  "day": "TUE",
+  "tag": "R19.2",
+  "title": "DailyXP · TUE 2026-12-01",
   "questions": [
     {
       "id": "S1",
       "phase": "speed",
       "subject": "Science",
-      "prompt": "A sealed jar of reacting chemicals weighs the same before and after",
-      "block": {
-        "label": "Swipe Sort",
-        "hue": "#39A7DE",
-        "icon": "⇆",
-        "sub": "Flick each card up into its bucket",
-        "cta": "Start swiping →"
-      },
-      "type": "swipe",
-      "left": "True",
-      "right": "False",
-      "answer": "True",
-      "why": "In a closed system no matter can enter or leave, so mass is conserved — the total mass of reactants equals the total mass of products.",
-      "fresh": false
-    },
-    {
-      "id": "S2",
-      "phase": "speed",
-      "subject": "History",
-      "prompt": "Japan's army wanted total submission from China in 1937, with military strategy behind the massacre",
-      "block": {
-        "label": "Swipe Sort",
-        "hue": "#39A7DE",
-        "icon": "⇆",
-        "sub": "Flick each card up into its bucket",
-        "cta": "Start swiping →"
-      },
-      "type": "swipe",
-      "left": "True",
-      "right": "False",
-      "answer": "True",
-      "why": "The Nanjing Massacre was driven by a deliberate military strategy to terrorise China into surrender, not just random cruelty by individual soldiers.",
-      "fresh": false
-    },
-    {
-      "id": "S3",
-      "phase": "speed",
-      "subject": "Food Technology",
-      "prompt": "Food selection includes why people choose foods, not just what they buy",
-      "block": {
-        "label": "Swipe Sort",
-        "hue": "#39A7DE",
-        "icon": "⇆",
-        "sub": "Flick each card up into its bucket",
-        "cta": "Start swiping →"
-      },
-      "type": "swipe",
-      "left": "True",
-      "right": "False",
-      "answer": "True",
-      "why": "Food selection covers the reasons behind choices — cost, culture, taste, religion — not merely the act of purchasing.",
-      "fresh": false
-    },
-    {
-      "id": "S4",
-      "phase": "speed",
-      "subject": "Food Technology",
-      "prompt": "Protein's only job is giving the body energy",
+      "prompt": "A reaction in a sealed jar loses mass",
       "block": {
         "label": "Swipe Sort",
         "hue": "#39A7DE",
@@ -78,14 +21,71 @@
       "left": "True",
       "right": "False",
       "answer": "False",
-      "why": "Protein's main role is building and repairing body tissue — carbohydrates and fats are the body's main energy sources.",
+      "why": "In a closed system no matter can escape, so mass is conserved — total mass before equals total mass after.",
+      "fresh": false
+    },
+    {
+      "id": "S2",
+      "phase": "speed",
+      "subject": "History",
+      "prompt": "The Nanjing Massacre happened only because individual soldiers lost their tempers",
+      "block": {
+        "label": "Swipe Sort",
+        "hue": "#39A7DE",
+        "icon": "⇆",
+        "sub": "Flick each card up into its bucket",
+        "cta": "Start swiping →"
+      },
+      "type": "swipe",
+      "left": "True",
+      "right": "False",
+      "answer": "False",
+      "why": "Japan's military leadership wanted to crush Chinese resistance and force quick surrender — it was driven by strategy, not just random cruelty.",
+      "fresh": false
+    },
+    {
+      "id": "S3",
+      "phase": "speed",
+      "subject": "Food Technology",
+      "prompt": "A person's religion can never affect their food choices",
+      "block": {
+        "label": "Swipe Sort",
+        "hue": "#39A7DE",
+        "icon": "⇆",
+        "sub": "Flick each card up into its bucket",
+        "cta": "Start swiping →"
+      },
+      "type": "swipe",
+      "left": "True",
+      "right": "False",
+      "answer": "False",
+      "why": "Religion often shapes what people eat — for example rules about pork, beef, or fasting — so it is a real influence on food selection.",
+      "fresh": false
+    },
+    {
+      "id": "S4",
+      "phase": "speed",
+      "subject": "Food Technology",
+      "prompt": "Food can help protect the body against illness",
+      "block": {
+        "label": "Swipe Sort",
+        "hue": "#39A7DE",
+        "icon": "⇆",
+        "sub": "Flick each card up into its bucket",
+        "cta": "Start swiping →"
+      },
+      "type": "swipe",
+      "left": "True",
+      "right": "False",
+      "answer": "True",
+      "why": "Certain nutrients, like vitamins and minerals, help the immune system fight off infection — protection is a real function of food, not just energy.",
       "fresh": false
     },
     {
       "id": "S5",
       "phase": "speed",
       "subject": "Food Technology",
-      "prompt": "On a food label, why is protein especially important for a teenager?",
+      "prompt": "Which nutrient group should a teenager eat the LEAST of in a balanced diet?",
       "block": {
         "label": "Quick Recall",
         "hue": "#16E08C",
@@ -93,13 +93,13 @@
         "sub": "Four options, one answer — keep it fast",
         "cta": "Keep going →"
       },
-      "answer": "Protein builds and repairs growing body tissue",
-      "why": "Protein's main job is growth and repair of muscle and other tissue — carbohydrate and fat are the body's main quick-energy sources, not protein.",
+      "answer": "Fats and sugars",
+      "why": "The eatwell plate shows fats and sugars should only take up a small portion, while fruit, veg, protein and starchy carbs form the bulk of a balanced diet.",
       "options": [
-        "Protein builds and repairs growing body tissue",
-        "Protein is mainly used for quick bursts of energy",
-        "Protein is only needed to keep skin looking clear",
-        "Protein mainly helps digestion run more smoothly"
+        "Fats and sugars",
+        "Fruits and vegetables",
+        "Proteins like meat and beans",
+        "Starchy carbohydrates"
       ],
       "fresh": false
     },
@@ -107,7 +107,7 @@
       "id": "S6",
       "phase": "speed",
       "subject": "Commerce",
-      "prompt": "Editing and finalising footage for a promo video is part of which task?",
+      "prompt": "Filming raw footage for a promo video is part of which task?",
       "block": {
         "label": "Quick Recall",
         "hue": "#16E08C",
@@ -116,12 +116,12 @@
         "cta": "Keep going →"
       },
       "answer": "Content creation",
-      "why": "Editing footage into the finished video is part of content creation, the stage where the actual video material is produced.",
+      "why": "Filming footage, writing scripts, and choosing music are all part of making the content itself — content creation.",
       "options": [
         "Content creation",
-        "Market analysis",
-        "Online testing",
-        "Budget planning"
+        "Market research",
+        "Financial planning",
+        "Online testing"
       ],
       "fresh": false
     },
@@ -129,7 +129,7 @@
       "id": "S7",
       "phase": "speed",
       "subject": "English",
-      "prompt": "Which Oxford college did Oscar Wilde attend?",
+      "prompt": "At which London court was Oscar Wilde tried for gross indecency in 1895?",
       "block": {
         "label": "Quick Recall",
         "hue": "#16E08C",
@@ -137,13 +137,13 @@
         "sub": "Four options, one answer — keep it fast",
         "cta": "Keep going →"
       },
-      "answer": "Magdalen College",
-      "why": "Wilde studied classics at Magdalen College, Oxford, where he won the Newdigate Prize for poetry.",
+      "answer": "Old Bailey",
+      "why": "Oscar Wilde's 1895 criminal trial for gross indecency was held at the Old Bailey, London's central criminal court, resulting in his imprisonment.",
       "options": [
-        "Magdalen College",
-        "Trinity College",
-        "King's College",
-        "Balliol College"
+        "Old Bailey",
+        "Royal Courts of Justice",
+        "Westminster Hall",
+        "Middlesex Guildhall"
       ],
       "fresh": false
     },
@@ -151,7 +151,7 @@
       "id": "S8",
       "phase": "speed",
       "subject": "English",
-      "prompt": "Which 18th-century writer is famous for the satire Gulliver's Travels?",
+      "prompt": "What term describes a satirical character who stands for a real public figure?",
       "block": {
         "label": "Quick Recall",
         "hue": "#16E08C",
@@ -159,13 +159,13 @@
         "sub": "Four options, one answer — keep it fast",
         "cta": "Keep going →"
       },
-      "answer": "Jonathan Swift",
-      "why": "Jonathan Swift wrote Gulliver's Travels, using satire to mock politics and society of his time.",
+      "answer": "Caricature",
+      "why": "A caricature exaggerates a real person's traits to mock or criticise them, a common satirical technique for representing public figures.",
       "options": [
-        "Jonathan Swift",
-        "Charles Dickens",
-        "William Blake",
-        "Jane Austen"
+        "Caricature",
+        "Protagonist",
+        "Narrator",
+        "Antagonist"
       ],
       "fresh": true
     },
@@ -173,7 +173,7 @@
       "id": "S9",
       "phase": "speed",
       "subject": "Maths",
-      "prompt": "A triangle has a base of 25 cm and a height of 6 cm. What is its area?",
+      "prompt": "A triangle has a base of 18 cm and a height of 5 cm. What is its area?",
       "block": {
         "label": "Quick Recall",
         "hue": "#16E08C",
@@ -181,13 +181,13 @@
         "sub": "Four options, one answer — keep it fast",
         "cta": "Keep going →"
       },
-      "answer": "75 cm²",
-      "why": "Area equals ½ × base × height, so ½ × 25 × 6 = 75 cm². Rushing to skip the halving step gives double the real answer.",
+      "answer": "45 cm²",
+      "why": "Area = ½ × base × height = ½ × 18 × 5 = 45 cm². Halving is the step that's easy to rush past.",
       "options": [
-        "75 cm²",
-        "150 cm²",
-        "31 cm²",
-        "90 cm²"
+        "45 cm²",
+        "90 cm²",
+        "23 cm²",
+        "40 cm²"
       ],
       "fresh": false,
       "repair": true
@@ -196,7 +196,7 @@
       "id": "S10",
       "phase": "speed",
       "subject": "Maths",
-      "prompt": "A cuboid is 5 cm long, 4 cm wide, and 3 cm high. What is its total surface area?",
+      "prompt": "Which two measurements do you multiply to find a cylinder's curved surface area?",
       "block": {
         "label": "Scrub It",
         "hue": "#B18CFF",
@@ -204,13 +204,13 @@
         "sub": "Rub out the wrong answers with your finger",
         "cta": "Start scrubbing →"
       },
-      "answer": "94 cm²",
-      "why": "Add the areas of all six faces: 2(5×4) + 2(5×3) + 2(4×3) = 40+30+24 = 94 cm². A common error is only finding the volume (60 cm³) or forgetting to double each pair of faces.",
+      "answer": "Circumference and height",
+      "why": "Curved surface area = circumference (2πr) × height — it wraps the circle's edge around the cylinder's height.",
       "options": [
-        "94 cm²",
-        "60 cm²",
-        "47 cm²",
-        "120 cm²"
+        "Circumference and height",
+        "Radius and radius",
+        "Diameter and diameter",
+        "Height and radius squared"
       ],
       "mode": "scrub",
       "fresh": false
@@ -219,7 +219,7 @@
       "id": "S11",
       "phase": "speed",
       "subject": "Geography",
-      "prompt": "What was Australia's post-WWII slogan urging mass immigration?",
+      "prompt": "What did Australia's post-WWII 'Populate or Perish' policy mainly aim to do?",
       "block": {
         "label": "Scrub It",
         "hue": "#B18CFF",
@@ -227,13 +227,13 @@
         "sub": "Rub out the wrong answers with your finger",
         "cta": "Start scrubbing →"
       },
-      "answer": "Populate or perish",
-      "why": "'Populate or perish' reflected fears that Australia needed a much bigger population for defence and economic growth after WWII.",
+      "answer": "Boost population fast",
+      "why": "'Populate or Perish' urged rapid population growth through mass immigration after WWII, driven by fears of invasion and a need for industrial labour.",
       "options": [
-        "Populate or perish",
-        "Advance Australia",
-        "Unity in diversity",
-        "Fair go for all"
+        "Boost population fast",
+        "Restrict all migration",
+        "Favour only British migrants",
+        "Limit city growth sharply"
       ],
       "mode": "scrub",
       "fresh": false
@@ -242,7 +242,7 @@
       "id": "S12",
       "phase": "speed",
       "subject": "History",
-      "prompt": "What building did Hitler's 1923 Munich Putsch march set out from?",
+      "prompt": "Where did the 1923 Munich Putsch march set out from?",
       "block": {
         "label": "Scrub It",
         "hue": "#B18CFF",
@@ -250,13 +250,13 @@
         "sub": "Rub out the wrong answers with your finger",
         "cta": "Start scrubbing →"
       },
-      "answer": "A large beer hall",
-      "why": "The putsch began at the Bürgerbräukeller, a large Munich beer hall, where Hitler declared a revolution before the failed march.",
+      "answer": "A Munich beer hall",
+      "why": "Hitler launched the 1923 putsch from a Munich beer hall, the Bürgerbräukeller, where he declared a national revolution before the march failed.",
       "options": [
-        "A large beer hall",
-        "The city parliament",
-        "A railway station",
-        "An army barracks"
+        "A Munich beer hall",
+        "The Reichstag building",
+        "A Berlin courthouse",
+        "A Bavarian army base"
       ],
       "mode": "scrub",
       "fresh": false
@@ -265,7 +265,7 @@
       "id": "T1",
       "phase": "steady",
       "subject": "Maths",
-      "prompt": "A triangle has a base of 15 cm and a height of 4 cm. Slow down and work through it step by step: what is its area?",
+      "prompt": "A triangle has a base of 18 cm and a height of 8 cm. Work through it calmly: what is its area?",
       "block": {
         "label": "Numeric",
         "hue": "#14C7C7",
@@ -274,25 +274,25 @@
         "cta": "Start →"
       },
       "type": "numeric",
-      "answer": 30,
+      "answer": 72,
       "calc": false,
       "pre": "",
       "post": " cm²",
-      "why": "Area = ½ × base × height = ½ × 15 × 4 = 30 cm². Always halve after multiplying base and height.",
+      "why": "Area = ½ × base × height = ½ × 18 × 8 = 72 cm². Say the formula first, then multiply, then halve.",
       "fresh": false
     },
     {
       "id": "T2",
       "phase": "steady",
       "subject": "English",
-      "prompt": "From a while back — in Lord of the Flies, what finally happens to Ralph's signal fire that lets a ship pass by?",
-      "answer": "It goes out",
-      "why": "The hunters let the signal fire die out while off hunting, so a passing ship misses them — showing survival has replaced rescue as their priority.",
+      "prompt": "From a while back — in Lord of the Flies, what does Jack's growing obsession with hunting mainly represent?",
+      "answer": "Rising savagery",
+      "why": "Jack's obsession with hunting marks his descent into savagery, as he abandons civilised rules for violence and power.",
       "options": [
-        "It goes out",
-        "It burns the whole island",
-        "Piggy puts it out",
-        "It is moved to the beach"
+        "Rising savagery",
+        "Loyalty to Ralph",
+        "Fear of the dark",
+        "Desire for rescue"
       ],
       "fresh": false,
       "throwback": true
@@ -301,7 +301,7 @@
       "id": "T3",
       "phase": "steady",
       "subject": "Science",
-      "prompt": "What do we call a container that lets no gas or matter escape during a reaction?",
+      "prompt": "If 25g of reactants react completely in a sealed container, what is the mass of the products?",
       "block": {
         "label": "Short Answer",
         "hue": "#E0559B",
@@ -311,18 +311,18 @@
       },
       "type": "text",
       "accept": [
-        "closed system",
-        "sealed container",
-        "closed container"
+        "25g",
+        "25 grams",
+        "25"
       ],
-      "why": "A closed (sealed) system traps all gases and matter, so no mass can escape or enter — this is why mass appears conserved.",
+      "why": "Mass is conserved in a closed system — the total mass of products always equals the total mass of reactants that reacted.",
       "fresh": false
     },
     {
       "id": "T4",
       "phase": "steady",
       "subject": "Science",
-      "prompt": "What is it called when a chemical reaction produces a colour change?",
+      "prompt": "What do we call the new substances formed at the end of a chemical reaction?",
       "block": {
         "label": "Short Answer",
         "hue": "#E0559B",
@@ -332,24 +332,24 @@
       },
       "type": "text",
       "accept": [
-        "colour change",
-        "color change"
+        "products",
+        "the products"
       ],
-      "why": "A colour change is one visible sign that a new substance has formed during a chemical reaction.",
+      "why": "The products are the new substances made once a chemical reaction has finished, as opposed to the reactants it started with.",
       "fresh": false
     },
     {
       "id": "T5",
       "phase": "steady",
       "subject": "PDHPE",
-      "prompt": "What marketing trick makes a snack seem healthier than it actually is?",
-      "answer": "Misleading health claims",
-      "why": "Words like 'natural' or 'low fat' on packaging can make a snack appear healthier than its full nutrition label shows.",
+      "prompt": "What does a 'buy one get one free' offer mainly encourage shoppers to do?",
+      "answer": "Buy more than planned",
+      "why": "Special deals like 'buy one get one free' are designed to increase the amount people purchase, often regardless of whether they need it or it's healthy.",
       "options": [
-        "Misleading health claims",
-        "Loud background music",
-        "A low shelf price",
-        "A long use-by date"
+        "Buy more than planned",
+        "Compare nutrition labels",
+        "Choose fresh produce",
+        "Cook meals at home"
       ],
       "fresh": false
     },
@@ -357,14 +357,14 @@
       "id": "T6",
       "phase": "steady",
       "subject": "PDHPE",
-      "prompt": "On a nutrition label, what does the energy value usually measure in?",
-      "answer": "Kilojoules",
-      "why": "Energy on an Australian nutrition label is given in kilojoules (kJ), not grams or milligrams, which are used for nutrients like fat or sugar.",
+      "prompt": "On a nutrition label, what nutrient should a teenager especially watch if trying to limit tooth decay?",
+      "answer": "Sugar",
+      "why": "Sugar is listed under carbohydrates and frequent high intake is strongly linked to tooth decay, so it's worth checking closely on a label.",
       "options": [
-        "Kilojoules",
-        "Grams",
-        "Milligrams",
-        "Percent"
+        "Sugar",
+        "Protein",
+        "Fibre",
+        "Iron"
       ],
       "fresh": false
     },
@@ -372,7 +372,7 @@
       "id": "TB1",
       "phase": "teach",
       "subject": "PDHPE",
-      "prompt": "A teenager sees an ad where a popular streamer eats a sugary snack while gaming. Explain how this ad could shape the teenager's food choice, even though the snack isn't a healthy option."
+      "prompt": "Explain how a marketing technique, like a celebrity endorsement, could lead a teenager to choose a less healthy snack even if they know a healthier option exists."
     }
   ]
 }
