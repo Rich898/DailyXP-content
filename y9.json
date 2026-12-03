@@ -1,15 +1,15 @@
 {
   "student": "y9",
-  "date": "2026-12-01",
-  "day": "TUE",
-  "tag": "R19.2",
-  "title": "DailyXP · TUE 2026-12-01",
+  "date": "2026-12-03",
+  "day": "THU",
+  "tag": "R19.4",
+  "title": "DailyXP · THU 2026-12-03",
   "questions": [
     {
       "id": "S1",
       "phase": "speed",
       "subject": "Science",
-      "prompt": "A reaction in a sealed jar loses mass",
+      "prompt": "A reaction in a sealed jar: total mass changes",
       "block": {
         "label": "Swipe Sort",
         "hue": "#39A7DE",
@@ -21,52 +21,14 @@
       "left": "True",
       "right": "False",
       "answer": "False",
-      "why": "In a closed system no matter can escape, so mass is conserved — total mass before equals total mass after.",
+      "why": "Mass is conserved in a closed system — the atoms just rearrange into new products, none escape, so total mass stays the same.",
       "fresh": false
     },
     {
       "id": "S2",
       "phase": "speed",
       "subject": "History",
-      "prompt": "The Nanjing Massacre happened only because individual soldiers lost their tempers",
-      "block": {
-        "label": "Swipe Sort",
-        "hue": "#39A7DE",
-        "icon": "⇆",
-        "sub": "Flick each card up into its bucket",
-        "cta": "Start swiping →"
-      },
-      "type": "swipe",
-      "left": "True",
-      "right": "False",
-      "answer": "False",
-      "why": "Japan's military leadership wanted to crush Chinese resistance and force quick surrender — it was driven by strategy, not just random cruelty.",
-      "fresh": false
-    },
-    {
-      "id": "S3",
-      "phase": "speed",
-      "subject": "Food Technology",
-      "prompt": "A person's religion can never affect their food choices",
-      "block": {
-        "label": "Swipe Sort",
-        "hue": "#39A7DE",
-        "icon": "⇆",
-        "sub": "Flick each card up into its bucket",
-        "cta": "Start swiping →"
-      },
-      "type": "swipe",
-      "left": "True",
-      "right": "False",
-      "answer": "False",
-      "why": "Religion often shapes what people eat — for example rules about pork, beef, or fasting — so it is a real influence on food selection.",
-      "fresh": false
-    },
-    {
-      "id": "S4",
-      "phase": "speed",
-      "subject": "Food Technology",
-      "prompt": "Food can help protect the body against illness",
+      "prompt": "Japan's army had invaded Manchuria before attacking Nanjing",
       "block": {
         "label": "Swipe Sort",
         "hue": "#39A7DE",
@@ -78,14 +40,52 @@
       "left": "True",
       "right": "False",
       "answer": "True",
-      "why": "Certain nutrients, like vitamins and minerals, help the immune system fight off infection — protection is a real function of food, not just energy.",
+      "why": "Japan seized Manchuria in 1931, years before the 1937 invasion of China and the attack on Nanjing — it was part of a longer campaign of expansion, not a sudden single act.",
+      "fresh": false
+    },
+    {
+      "id": "S3",
+      "phase": "speed",
+      "subject": "Food Technology",
+      "prompt": "Advertising can influence what food a person selects",
+      "block": {
+        "label": "Swipe Sort",
+        "hue": "#39A7DE",
+        "icon": "⇆",
+        "sub": "Flick each card up into its bucket",
+        "cta": "Start swiping →"
+      },
+      "type": "swipe",
+      "left": "True",
+      "right": "False",
+      "answer": "True",
+      "why": "Advertising shapes food selection by making certain products seem more appealing or popular, which is why it's studied as a real factor, not just taste or price.",
+      "fresh": false
+    },
+    {
+      "id": "S4",
+      "phase": "speed",
+      "subject": "Food Technology",
+      "prompt": "Food provides materials the body uses to grow and repair itself",
+      "block": {
+        "label": "Swipe Sort",
+        "hue": "#39A7DE",
+        "icon": "⇆",
+        "sub": "Flick each card up into its bucket",
+        "cta": "Start swiping →"
+      },
+      "type": "swipe",
+      "left": "True",
+      "right": "False",
+      "answer": "True",
+      "why": "Beyond energy, food supplies nutrients like protein that the body uses to build new cells and repair damaged tissue.",
       "fresh": false
     },
     {
       "id": "S5",
       "phase": "speed",
       "subject": "Food Technology",
-      "prompt": "Which nutrient group should a teenager eat the LEAST of in a balanced diet?",
+      "prompt": "Why does a teenager's body need a balanced diet?",
       "block": {
         "label": "Quick Recall",
         "hue": "#16E08C",
@@ -93,13 +93,13 @@
         "sub": "Four options, one answer — keep it fast",
         "cta": "Keep going →"
       },
-      "answer": "Fats and sugars",
-      "why": "The eatwell plate shows fats and sugars should only take up a small portion, while fruit, veg, protein and starchy carbs form the bulk of a balanced diet.",
+      "answer": "For growth, energy and repair",
+      "why": "A balanced diet gives the body energy to use, materials to grow, and resources to repair itself — not just one of these jobs.",
       "options": [
-        "Fats and sugars",
-        "Fruits and vegetables",
-        "Proteins like meat and beans",
-        "Starchy carbohydrates"
+        "For growth, energy and repair",
+        "For energy and flavour only",
+        "For digestion and sleep only",
+        "For strong hair and nails only"
       ],
       "fresh": false
     },
@@ -107,7 +107,7 @@
       "id": "S6",
       "phase": "speed",
       "subject": "Commerce",
-      "prompt": "Filming raw footage for a promo video is part of which task?",
+      "prompt": "Deciding the key message a promo video should send is part of which task?",
       "block": {
         "label": "Quick Recall",
         "hue": "#16E08C",
@@ -116,11 +116,11 @@
         "cta": "Keep going →"
       },
       "answer": "Content creation",
-      "why": "Filming footage, writing scripts, and choosing music are all part of making the content itself — content creation.",
+      "why": "Planning the message a video communicates is a creative decision made while producing the content, so it falls under content creation.",
       "options": [
         "Content creation",
         "Market research",
-        "Financial planning",
+        "Budget planning",
         "Online testing"
       ],
       "fresh": false
@@ -129,7 +129,7 @@
       "id": "S7",
       "phase": "speed",
       "subject": "English",
-      "prompt": "At which London court was Oscar Wilde tried for gross indecency in 1895?",
+      "prompt": "What crime was Oscar Wilde convicted of in 1895?",
       "block": {
         "label": "Quick Recall",
         "hue": "#16E08C",
@@ -137,13 +137,13 @@
         "sub": "Four options, one answer — keep it fast",
         "cta": "Keep going →"
       },
-      "answer": "Old Bailey",
-      "why": "Oscar Wilde's 1895 criminal trial for gross indecency was held at the Old Bailey, London's central criminal court, resulting in his imprisonment.",
+      "answer": "Gross indecency",
+      "why": "Wilde was convicted of gross indecency in 1895 for relationships with men, which was illegal in England at the time, and was sentenced to two years' hard labour.",
       "options": [
-        "Old Bailey",
-        "Royal Courts of Justice",
-        "Westminster Hall",
-        "Middlesex Guildhall"
+        "Gross indecency",
+        "Public drunkenness",
+        "Theft of property",
+        "Tax evasion fraud"
       ],
       "fresh": false
     },
@@ -151,7 +151,7 @@
       "id": "S8",
       "phase": "speed",
       "subject": "English",
-      "prompt": "What term describes a satirical character who stands for a real public figure?",
+      "prompt": "What does a satirist usually exaggerate to make a target look foolish?",
       "block": {
         "label": "Quick Recall",
         "hue": "#16E08C",
@@ -159,13 +159,13 @@
         "sub": "Four options, one answer — keep it fast",
         "cta": "Keep going →"
       },
-      "answer": "Caricature",
-      "why": "A caricature exaggerates a real person's traits to mock or criticise them, a common satirical technique for representing public figures.",
+      "answer": "Their flaws",
+      "why": "Satire works by exaggerating a target's real flaws or weaknesses, stretching them until they look ridiculous, to criticise them.",
       "options": [
-        "Caricature",
-        "Protagonist",
-        "Narrator",
-        "Antagonist"
+        "Their flaws",
+        "Their height",
+        "Their age",
+        "Their wealth only"
       ],
       "fresh": true
     },
@@ -173,7 +173,7 @@
       "id": "S9",
       "phase": "speed",
       "subject": "Maths",
-      "prompt": "A triangle has a base of 18 cm and a height of 5 cm. What is its area?",
+      "prompt": "A triangle has a base of 16 cm and a height of 5 cm. What is its area?",
       "block": {
         "label": "Quick Recall",
         "hue": "#16E08C",
@@ -181,13 +181,13 @@
         "sub": "Four options, one answer — keep it fast",
         "cta": "Keep going →"
       },
-      "answer": "45 cm²",
-      "why": "Area = ½ × base × height = ½ × 18 × 5 = 45 cm². Halving is the step that's easy to rush past.",
+      "answer": "40 cm²",
+      "why": "Area of a triangle is ½ × base × height, so ½ × 16 × 5 = 40 cm². Slow down and halve before multiplying out.",
       "options": [
-        "45 cm²",
-        "90 cm²",
-        "23 cm²",
-        "40 cm²"
+        "40 cm²",
+        "80 cm²",
+        "21 cm²",
+        "35 cm²"
       ],
       "fresh": false,
       "repair": true
@@ -196,7 +196,7 @@
       "id": "S10",
       "phase": "speed",
       "subject": "Maths",
-      "prompt": "Which two measurements do you multiply to find a cylinder's curved surface area?",
+      "prompt": "A cylinder has radius 5 cm. What is the area of one circular end? (use π ≈ 3.14)",
       "block": {
         "label": "Scrub It",
         "hue": "#B18CFF",
@@ -204,13 +204,13 @@
         "sub": "Rub out the wrong answers with your finger",
         "cta": "Start scrubbing →"
       },
-      "answer": "Circumference and height",
-      "why": "Curved surface area = circumference (2πr) × height — it wraps the circle's edge around the cylinder's height.",
+      "answer": "78.5 cm²",
+      "why": "Area of a circle is πr², so 3.14 × 5² = 3.14 × 25 = 78.5 cm². Other options confuse radius with diameter or mix up the formula.",
       "options": [
-        "Circumference and height",
-        "Radius and radius",
-        "Diameter and diameter",
-        "Height and radius squared"
+        "78.5 cm²",
+        "31.4 cm²",
+        "157 cm²",
+        "25 cm²"
       ],
       "mode": "scrub",
       "fresh": false
@@ -219,7 +219,7 @@
       "id": "S11",
       "phase": "speed",
       "subject": "Geography",
-      "prompt": "What did Australia's post-WWII 'Populate or Perish' policy mainly aim to do?",
+      "prompt": "What is the term for people moving within the same country, like farm to city?",
       "block": {
         "label": "Scrub It",
         "hue": "#B18CFF",
@@ -227,13 +227,13 @@
         "sub": "Rub out the wrong answers with your finger",
         "cta": "Start scrubbing →"
       },
-      "answer": "Boost population fast",
-      "why": "'Populate or Perish' urged rapid population growth through mass immigration after WWII, driven by fears of invasion and a need for industrial labour.",
+      "answer": "Internal migration",
+      "why": "Internal migration means moving within the same country, such as from a rural town to a city, unlike international migration between countries.",
       "options": [
-        "Boost population fast",
-        "Restrict all migration",
-        "Favour only British migrants",
-        "Limit city growth sharply"
+        "Internal migration",
+        "International migration",
+        "Permanent residency",
+        "Assisted passage"
       ],
       "mode": "scrub",
       "fresh": false
@@ -242,7 +242,7 @@
       "id": "S12",
       "phase": "speed",
       "subject": "History",
-      "prompt": "Where did the 1923 Munich Putsch march set out from?",
+      "prompt": "In which year did Hitler's Munich Putsch take place?",
       "block": {
         "label": "Scrub It",
         "hue": "#B18CFF",
@@ -250,13 +250,13 @@
         "sub": "Rub out the wrong answers with your finger",
         "cta": "Start scrubbing →"
       },
-      "answer": "A Munich beer hall",
-      "why": "Hitler launched the 1923 putsch from a Munich beer hall, the Bürgerbräukeller, where he declared a national revolution before the march failed.",
+      "answer": "1923",
+      "why": "The Munich Putsch happened in 1923, during a year of hyperinflation crisis, not in 1919 (founding of Weimar), 1929 (Depression), or 1933 (Hitler becomes Chancellor).",
       "options": [
-        "A Munich beer hall",
-        "The Reichstag building",
-        "A Berlin courthouse",
-        "A Bavarian army base"
+        "1923",
+        "1919",
+        "1929",
+        "1933"
       ],
       "mode": "scrub",
       "fresh": false
@@ -265,7 +265,7 @@
       "id": "T1",
       "phase": "steady",
       "subject": "Maths",
-      "prompt": "A triangle has a base of 18 cm and a height of 8 cm. Work through it calmly: what is its area?",
+      "prompt": "A triangle has a base of 16 cm and a height of 6 cm. Work through it calmly: what is its area?",
       "block": {
         "label": "Numeric",
         "hue": "#14C7C7",
@@ -274,25 +274,25 @@
         "cta": "Start →"
       },
       "type": "numeric",
-      "answer": 72,
+      "answer": 48,
       "calc": false,
       "pre": "",
       "post": " cm²",
-      "why": "Area = ½ × base × height = ½ × 18 × 8 = 72 cm². Say the formula first, then multiply, then halve.",
+      "why": "Area = ½ × base × height = ½ × 16 × 6 = 48 cm². Say the formula first, then multiply — don't skip the halving step.",
       "fresh": false
     },
     {
       "id": "T2",
       "phase": "steady",
       "subject": "English",
-      "prompt": "From a while back — in Lord of the Flies, what does Jack's growing obsession with hunting mainly represent?",
-      "answer": "Rising savagery",
-      "why": "Jack's obsession with hunting marks his descent into savagery, as he abandons civilised rules for violence and power.",
+      "prompt": "From a while back — in Lord of the Flies, who is mocked for his weight and glasses but thinks most clearly?",
+      "answer": "Piggy",
+      "why": "Piggy is teased for his appearance but consistently offers the clearest, most rational thinking of the boys on the island.",
       "options": [
-        "Rising savagery",
-        "Loyalty to Ralph",
-        "Fear of the dark",
-        "Desire for rescue"
+        "Piggy",
+        "Ralph",
+        "Jack",
+        "Simon"
       ],
       "fresh": false,
       "throwback": true
@@ -301,7 +301,7 @@
       "id": "T3",
       "phase": "steady",
       "subject": "Science",
-      "prompt": "If 25g of reactants react completely in a sealed container, what is the mass of the products?",
+      "prompt": "In a sealed container, 20g of reactants react completely. What is the mass of the products?",
       "block": {
         "label": "Short Answer",
         "hue": "#E0559B",
@@ -311,18 +311,18 @@
       },
       "type": "text",
       "accept": [
-        "25g",
-        "25 grams",
-        "25"
+        "20g",
+        "20 grams",
+        "20"
       ],
-      "why": "Mass is conserved in a closed system — the total mass of products always equals the total mass of reactants that reacted.",
+      "why": "Mass is conserved in a closed system — the total mass of products equals the total mass of reactants, so it stays 20g.",
       "fresh": false
     },
     {
       "id": "T4",
       "phase": "steady",
       "subject": "Science",
-      "prompt": "What do we call the new substances formed at the end of a chemical reaction?",
+      "prompt": "What word describes a chemical reaction that absorbs heat and feels cold?",
       "block": {
         "label": "Short Answer",
         "hue": "#E0559B",
@@ -332,24 +332,23 @@
       },
       "type": "text",
       "accept": [
-        "products",
-        "the products"
+        "endothermic"
       ],
-      "why": "The products are the new substances made once a chemical reaction has finished, as opposed to the reactants it started with.",
+      "why": "An endothermic reaction absorbs heat energy from its surroundings, making things feel colder — the opposite of exothermic.",
       "fresh": false
     },
     {
       "id": "T5",
       "phase": "steady",
       "subject": "PDHPE",
-      "prompt": "What does a 'buy one get one free' offer mainly encourage shoppers to do?",
-      "answer": "Buy more than planned",
-      "why": "Special deals like 'buy one get one free' are designed to increase the amount people purchase, often regardless of whether they need it or it's healthy.",
+      "prompt": "Why might a cartoon mascot on a cereal box affect a child's food choice?",
+      "answer": "It makes the food seem fun and appealing",
+      "why": "Cartoon mascots are a marketing technique that makes food appealing to children, regardless of its actual nutritional value.",
       "options": [
-        "Buy more than planned",
-        "Compare nutrition labels",
-        "Choose fresh produce",
-        "Cook meals at home"
+        "It makes the food seem fun and appealing",
+        "It proves the food is healthy",
+        "It lists the nutrition facts clearly",
+        "It lowers the price of the cereal"
       ],
       "fresh": false
     },
@@ -357,14 +356,14 @@
       "id": "T6",
       "phase": "steady",
       "subject": "PDHPE",
-      "prompt": "On a nutrition label, what nutrient should a teenager especially watch if trying to limit tooth decay?",
-      "answer": "Sugar",
-      "why": "Sugar is listed under carbohydrates and frequent high intake is strongly linked to tooth decay, so it's worth checking closely on a label.",
+      "prompt": "On a chip packet's nutrition label, which nutrient is usually highest?",
+      "answer": "Carbohydrate",
+      "why": "Potato chips are mostly starch from potato, so carbohydrate is the highest nutrient by mass, even though fat content is also notable from frying.",
       "options": [
-        "Sugar",
-        "Protein",
-        "Fibre",
-        "Iron"
+        "Carbohydrate",
+        "Fat content",
+        "Protein amount",
+        "Fibre content"
       ],
       "fresh": false
     },
@@ -372,7 +371,7 @@
       "id": "TB1",
       "phase": "teach",
       "subject": "PDHPE",
-      "prompt": "Explain how a marketing technique, like a celebrity endorsement, could lead a teenager to choose a less healthy snack even if they know a healthier option exists."
+      "prompt": "A teenager sees an ad where a popular streamer eats a sugary snack during a livestream. Explain how this ad could shape the teenager's food choice, even though the snack isn't a healthy option."
     }
   ]
 }
