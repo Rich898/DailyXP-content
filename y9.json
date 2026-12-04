@@ -1,15 +1,15 @@
 {
   "student": "y9",
-  "date": "2026-12-03",
-  "day": "THU",
-  "tag": "R19.4",
-  "title": "DailyXP · THU 2026-12-03",
+  "date": "2026-12-04",
+  "day": "FRI",
+  "tag": "R19.5 · BATTLEGROUND",
+  "title": "DailyXP · FRI 2026-12-04",
   "questions": [
     {
       "id": "S1",
       "phase": "speed",
-      "subject": "Science",
-      "prompt": "A reaction in a sealed jar: total mass changes",
+      "subject": "Food Technology",
+      "prompt": "Choosing food based on religious rules",
       "block": {
         "label": "Swipe Sort",
         "hue": "#39A7DE",
@@ -18,17 +18,17 @@
         "cta": "Start swiping →"
       },
       "type": "swipe",
-      "left": "True",
-      "right": "False",
-      "answer": "False",
-      "why": "Mass is conserved in a closed system — the atoms just rearrange into new products, none escape, so total mass stays the same.",
+      "left": "Food Selection",
+      "right": "Not Food Selection",
+      "answer": "Food Selection",
+      "why": "Food selection covers every reason behind a food choice, including religious or cultural rules, not just what's in the trolley.",
       "fresh": false
     },
     {
       "id": "S2",
       "phase": "speed",
-      "subject": "History",
-      "prompt": "Japan's army had invaded Manchuria before attacking Nanjing",
+      "subject": "Food Technology",
+      "prompt": "Vitamins help the body work properly",
       "block": {
         "label": "Swipe Sort",
         "hue": "#39A7DE",
@@ -40,232 +40,14 @@
       "left": "True",
       "right": "False",
       "answer": "True",
-      "why": "Japan seized Manchuria in 1931, years before the 1937 invasion of China and the attack on Nanjing — it was part of a longer campaign of expansion, not a sudden single act.",
-      "fresh": false
-    },
-    {
-      "id": "S3",
-      "phase": "speed",
-      "subject": "Food Technology",
-      "prompt": "Advertising can influence what food a person selects",
-      "block": {
-        "label": "Swipe Sort",
-        "hue": "#39A7DE",
-        "icon": "⇆",
-        "sub": "Flick each card up into its bucket",
-        "cta": "Start swiping →"
-      },
-      "type": "swipe",
-      "left": "True",
-      "right": "False",
-      "answer": "True",
-      "why": "Advertising shapes food selection by making certain products seem more appealing or popular, which is why it's studied as a real factor, not just taste or price.",
-      "fresh": false
-    },
-    {
-      "id": "S4",
-      "phase": "speed",
-      "subject": "Food Technology",
-      "prompt": "Food provides materials the body uses to grow and repair itself",
-      "block": {
-        "label": "Swipe Sort",
-        "hue": "#39A7DE",
-        "icon": "⇆",
-        "sub": "Flick each card up into its bucket",
-        "cta": "Start swiping →"
-      },
-      "type": "swipe",
-      "left": "True",
-      "right": "False",
-      "answer": "True",
-      "why": "Beyond energy, food supplies nutrients like protein that the body uses to build new cells and repair damaged tissue.",
-      "fresh": false
-    },
-    {
-      "id": "S5",
-      "phase": "speed",
-      "subject": "Food Technology",
-      "prompt": "Why does a teenager's body need a balanced diet?",
-      "block": {
-        "label": "Quick Recall",
-        "hue": "#16E08C",
-        "icon": "●",
-        "sub": "Four options, one answer — keep it fast",
-        "cta": "Keep going →"
-      },
-      "answer": "For growth, energy and repair",
-      "why": "A balanced diet gives the body energy to use, materials to grow, and resources to repair itself — not just one of these jobs.",
-      "options": [
-        "For growth, energy and repair",
-        "For energy and flavour only",
-        "For digestion and sleep only",
-        "For strong hair and nails only"
-      ],
-      "fresh": false
-    },
-    {
-      "id": "S6",
-      "phase": "speed",
-      "subject": "Commerce",
-      "prompt": "Deciding the key message a promo video should send is part of which task?",
-      "block": {
-        "label": "Quick Recall",
-        "hue": "#16E08C",
-        "icon": "●",
-        "sub": "Four options, one answer — keep it fast",
-        "cta": "Keep going →"
-      },
-      "answer": "Content creation",
-      "why": "Planning the message a video communicates is a creative decision made while producing the content, so it falls under content creation.",
-      "options": [
-        "Content creation",
-        "Market research",
-        "Budget planning",
-        "Online testing"
-      ],
-      "fresh": false
-    },
-    {
-      "id": "S7",
-      "phase": "speed",
-      "subject": "English",
-      "prompt": "What crime was Oscar Wilde convicted of in 1895?",
-      "block": {
-        "label": "Quick Recall",
-        "hue": "#16E08C",
-        "icon": "●",
-        "sub": "Four options, one answer — keep it fast",
-        "cta": "Keep going →"
-      },
-      "answer": "Gross indecency",
-      "why": "Wilde was convicted of gross indecency in 1895 for relationships with men, which was illegal in England at the time, and was sentenced to two years' hard labour.",
-      "options": [
-        "Gross indecency",
-        "Public drunkenness",
-        "Theft of property",
-        "Tax evasion fraud"
-      ],
-      "fresh": false
-    },
-    {
-      "id": "S8",
-      "phase": "speed",
-      "subject": "English",
-      "prompt": "What does a satirist usually exaggerate to make a target look foolish?",
-      "block": {
-        "label": "Quick Recall",
-        "hue": "#16E08C",
-        "icon": "●",
-        "sub": "Four options, one answer — keep it fast",
-        "cta": "Keep going →"
-      },
-      "answer": "Their flaws",
-      "why": "Satire works by exaggerating a target's real flaws or weaknesses, stretching them until they look ridiculous, to criticise them.",
-      "options": [
-        "Their flaws",
-        "Their height",
-        "Their age",
-        "Their wealth only"
-      ],
-      "fresh": true
-    },
-    {
-      "id": "S9",
-      "phase": "speed",
-      "subject": "Maths",
-      "prompt": "A triangle has a base of 16 cm and a height of 5 cm. What is its area?",
-      "block": {
-        "label": "Quick Recall",
-        "hue": "#16E08C",
-        "icon": "●",
-        "sub": "Four options, one answer — keep it fast",
-        "cta": "Keep going →"
-      },
-      "answer": "40 cm²",
-      "why": "Area of a triangle is ½ × base × height, so ½ × 16 × 5 = 40 cm². Slow down and halve before multiplying out.",
-      "options": [
-        "40 cm²",
-        "80 cm²",
-        "21 cm²",
-        "35 cm²"
-      ],
-      "fresh": false,
-      "repair": true
-    },
-    {
-      "id": "S10",
-      "phase": "speed",
-      "subject": "Maths",
-      "prompt": "A cylinder has radius 5 cm. What is the area of one circular end? (use π ≈ 3.14)",
-      "block": {
-        "label": "Scrub It",
-        "hue": "#B18CFF",
-        "icon": "⌫",
-        "sub": "Rub out the wrong answers with your finger",
-        "cta": "Start scrubbing →"
-      },
-      "answer": "78.5 cm²",
-      "why": "Area of a circle is πr², so 3.14 × 5² = 3.14 × 25 = 78.5 cm². Other options confuse radius with diameter or mix up the formula.",
-      "options": [
-        "78.5 cm²",
-        "31.4 cm²",
-        "157 cm²",
-        "25 cm²"
-      ],
-      "mode": "scrub",
-      "fresh": false
-    },
-    {
-      "id": "S11",
-      "phase": "speed",
-      "subject": "Geography",
-      "prompt": "What is the term for people moving within the same country, like farm to city?",
-      "block": {
-        "label": "Scrub It",
-        "hue": "#B18CFF",
-        "icon": "⌫",
-        "sub": "Rub out the wrong answers with your finger",
-        "cta": "Start scrubbing →"
-      },
-      "answer": "Internal migration",
-      "why": "Internal migration means moving within the same country, such as from a rural town to a city, unlike international migration between countries.",
-      "options": [
-        "Internal migration",
-        "International migration",
-        "Permanent residency",
-        "Assisted passage"
-      ],
-      "mode": "scrub",
-      "fresh": false
-    },
-    {
-      "id": "S12",
-      "phase": "speed",
-      "subject": "History",
-      "prompt": "In which year did Hitler's Munich Putsch take place?",
-      "block": {
-        "label": "Scrub It",
-        "hue": "#B18CFF",
-        "icon": "⌫",
-        "sub": "Rub out the wrong answers with your finger",
-        "cta": "Start scrubbing →"
-      },
-      "answer": "1923",
-      "why": "The Munich Putsch happened in 1923, during a year of hyperinflation crisis, not in 1919 (founding of Weimar), 1929 (Depression), or 1933 (Hitler becomes Chancellor).",
-      "options": [
-        "1923",
-        "1919",
-        "1929",
-        "1933"
-      ],
-      "mode": "scrub",
+      "why": "Vitamins and minerals are needed in small amounts but are essential for the body to function properly.",
       "fresh": false
     },
     {
       "id": "T1",
       "phase": "steady",
       "subject": "Maths",
-      "prompt": "A triangle has a base of 16 cm and a height of 6 cm. Work through it calmly: what is its area?",
+      "prompt": "A triangle has a base of 11 cm and a height of 10 cm. Work through it calmly: what is its area?",
       "block": {
         "label": "Numeric",
         "hue": "#14C7C7",
@@ -274,34 +56,39 @@
         "cta": "Start →"
       },
       "type": "numeric",
-      "answer": 48,
+      "answer": 55,
       "calc": false,
       "pre": "",
       "post": " cm²",
-      "why": "Area = ½ × base × height = ½ × 16 × 6 = 48 cm². Say the formula first, then multiply — don't skip the halving step.",
+      "why": "Area = ½ × base × height = ½ × 11 × 10 = 55 cm². Halve before multiplying, don't rush straight to base × height.",
       "fresh": false
     },
     {
       "id": "T2",
       "phase": "steady",
-      "subject": "English",
-      "prompt": "From a while back — in Lord of the Flies, who is mocked for his weight and glasses but thinks most clearly?",
-      "answer": "Piggy",
-      "why": "Piggy is teased for his appearance but consistently offers the clearest, most rational thinking of the boys on the island.",
-      "options": [
-        "Piggy",
-        "Ralph",
-        "Jack",
-        "Simon"
+      "subject": "Science",
+      "prompt": "In a sealed container, 45g of reactants react completely. What is the mass of the products?",
+      "block": {
+        "label": "Short Answer",
+        "hue": "#E0559B",
+        "icon": "✎",
+        "sub": "Type it — spelling never counts",
+        "cta": "Start →"
+      },
+      "type": "text",
+      "accept": [
+        "45",
+        "45g",
+        "45 g"
       ],
-      "fresh": false,
-      "throwback": true
+      "why": "Mass is conserved in a closed system, so the total mass of products equals the total mass of reactants: 45g.",
+      "fresh": false
     },
     {
       "id": "T3",
       "phase": "steady",
       "subject": "Science",
-      "prompt": "In a sealed container, 20g of reactants react completely. What is the mass of the products?",
+      "prompt": "What is it called when a gas forms and causes fizzing during a reaction?",
       "block": {
         "label": "Short Answer",
         "hue": "#E0559B",
@@ -311,67 +98,83 @@
       },
       "type": "text",
       "accept": [
-        "20g",
-        "20 grams",
-        "20"
+        "bubbling",
+        "effervescence",
+        "gas production"
       ],
-      "why": "Mass is conserved in a closed system — the total mass of products equals the total mass of reactants, so it stays 20g.",
+      "why": "Fizzing or bubbling shows a gas is being produced, which is one clear sign a chemical reaction has happened.",
       "fresh": false
     },
     {
       "id": "T4",
       "phase": "steady",
-      "subject": "Science",
-      "prompt": "What word describes a chemical reaction that absorbs heat and feels cold?",
-      "block": {
-        "label": "Short Answer",
-        "hue": "#E0559B",
-        "icon": "✎",
-        "sub": "Type it — spelling never counts",
-        "cta": "Start →"
-      },
-      "type": "text",
-      "accept": [
-        "endothermic"
+      "subject": "PDHPE",
+      "prompt": "A snack ad shows a famous footballer enjoying chips after a match. What is this marketing technique called?",
+      "answer": "Celebrity endorsement",
+      "why": "Using a famous person to promote a product is a celebrity endorsement — it makes the snack seem more appealing by association, not because it's actually healthy.",
+      "options": [
+        "Celebrity endorsement",
+        "Price discount",
+        "Nutrition labelling",
+        "Market research"
       ],
-      "why": "An endothermic reaction absorbs heat energy from its surroundings, making things feel colder — the opposite of exothermic.",
       "fresh": false
     },
     {
       "id": "T5",
       "phase": "steady",
       "subject": "PDHPE",
-      "prompt": "Why might a cartoon mascot on a cereal box affect a child's food choice?",
-      "answer": "It makes the food seem fun and appealing",
-      "why": "Cartoon mascots are a marketing technique that makes food appealing to children, regardless of its actual nutritional value.",
+      "prompt": "On a nutrition label, which nutrient is usually highest in a packet of chips?",
+      "answer": "Fat",
+      "why": "Chips are fried, so fat is usually the dominant nutrient on the label, not protein or fibre — that's why they're so energy-dense.",
       "options": [
-        "It makes the food seem fun and appealing",
-        "It proves the food is healthy",
-        "It lists the nutrition facts clearly",
-        "It lowers the price of the cereal"
+        "Fat",
+        "Protein",
+        "Fibre",
+        "Vitamin C"
       ],
       "fresh": false
     },
     {
       "id": "T6",
       "phase": "steady",
+      "subject": "Science",
+      "prompt": "What do we call the new substances formed after a chemical reaction finishes?",
+      "block": {
+        "label": "Short Answer",
+        "hue": "#E0559B",
+        "icon": "✎",
+        "sub": "Type it — spelling never counts",
+        "cta": "Start →"
+      },
+      "type": "text",
+      "accept": [
+        "products",
+        "product"
+      ],
+      "why": "The substances made at the end of a reaction are called products, while the starting substances are called reactants.",
+      "fresh": false
+    },
+    {
+      "id": "T7",
+      "phase": "steady",
       "subject": "PDHPE",
-      "prompt": "On a chip packet's nutrition label, which nutrient is usually highest?",
-      "answer": "Carbohydrate",
-      "why": "Potato chips are mostly starch from potato, so carbohydrate is the highest nutrient by mass, even though fat content is also notable from frying.",
+      "prompt": "Which tool shows the recommended proportions of food groups in a healthy diet?",
+      "answer": "The eatwell plate",
+      "why": "The eatwell plate is the visual guide showing how much of each food group should make up a balanced diet, unlike a label which only describes one product.",
       "options": [
-        "Carbohydrate",
-        "Fat content",
-        "Protein amount",
-        "Fibre content"
+        "The eatwell plate",
+        "A nutrition label",
+        "A recipe book",
+        "A calorie counter"
       ],
       "fresh": false
     },
     {
       "id": "TB1",
       "phase": "teach",
-      "subject": "PDHPE",
-      "prompt": "A teenager sees an ad where a popular streamer eats a sugary snack during a livestream. Explain how this ad could shape the teenager's food choice, even though the snack isn't a healthy option."
+      "subject": "Food Technology",
+      "prompt": "A friend says 'food selection' just means choosing what's cheapest at the shop. Explain what they're missing, and name two other real factors that actually shape what people eat."
     }
   ]
 }
