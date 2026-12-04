@@ -1,15 +1,15 @@
 {
   "student": "t1",
-  "date": "2026-11-27",
+  "date": "2026-12-04",
   "day": "FRI",
-  "tag": "T18.5 · BATTLEGROUND",
-  "title": "DailyXP · FRI 2026-11-27",
+  "tag": "T19.5 · BATTLEGROUND",
+  "title": "DailyXP · FRI 2026-12-04",
   "questions": [
     {
       "id": "S1",
       "phase": "speed",
       "subject": "Visual Arts",
-      "prompt": "Paint Like a Beast used fine detail brushes for precision",
+      "prompt": "Students used fine detail brushes to paint smooth, exact animals",
       "block": {
         "label": "Swipe Sort",
         "hue": "#39A7DE",
@@ -21,14 +21,14 @@
       "left": "True",
       "right": "False",
       "answer": "False",
-      "why": "False — the activities used bold, loose brushwork to capture energy and texture, not fine precise detail.",
+      "why": "False — Paint Like a Beast used bold, loose brushwork to capture movement and texture, not fine precise detail.",
       "fresh": false
     },
     {
       "id": "S2",
       "phase": "speed",
       "subject": "History",
-      "prompt": "A shogun held more real power than the emperor",
+      "prompt": "A shogun held more real military power than the emperor",
       "block": {
         "label": "Swipe Sort",
         "hue": "#39A7DE",
@@ -40,21 +40,21 @@
       "left": "True",
       "right": "False",
       "answer": "True",
-      "why": "True — the emperor was a ceremonial figurehead while the shogun actually commanded the military and political power.",
+      "why": "True — the shogun ruled with real military and political power, while the emperor kept only a ceremonial title.",
       "fresh": false
     },
     {
       "id": "T1",
       "phase": "steady",
       "subject": "English",
-      "prompt": "In Act 1 Scene 1, what punishment does Prince Escalus threaten for future fighting?",
-      "answer": "Death",
-      "why": "Escalus declares that anyone who disturbs the peace again will be put to death, trying to end the feud by force of law.",
+      "prompt": "In Act 1 Scene 1, what title does Prince Escalus hold over Verona?",
+      "answer": "Prince",
+      "why": "Escalus is the Prince of Verona, the ruling authority who intervenes to stop the feud — he outranks both the Capulets and Montagues.",
       "options": [
-        "Death",
-        "Exile",
-        "Prison",
-        "A fine"
+        "Prince",
+        "Duke",
+        "King",
+        "Lord Mayor"
       ],
       "fresh": false
     },
@@ -62,14 +62,14 @@
       "id": "T2",
       "phase": "steady",
       "subject": "Music",
-      "prompt": "In C-Am-F-G, which chord is the tonic 'home' chord?",
-      "answer": "C",
-      "why": "C is the 'I' or tonic chord, built on the first scale degree — the point of rest the progression returns to.",
+      "prompt": "In C-Am-F-G, which chord is built on the sixth scale degree?",
+      "answer": "Am chord",
+      "why": "Am is built on the sixth scale degree, making it the 'vi' chord. C is the 'i' (tonic), F is the 'iv', and G is the 'v' in this progression.",
       "options": [
-        "C",
-        "Am",
-        "F",
-        "G"
+        "Am chord",
+        "C chord",
+        "F chord",
+        "G chord"
       ],
       "fresh": false
     },
@@ -77,14 +77,14 @@
       "id": "T3",
       "phase": "steady",
       "subject": "Visual Arts",
-      "prompt": "In Paint Like a Beast, besides brushes, what else did students use to apply paint?",
-      "answer": "Sponges and rags",
-      "why": "Students used sponges and rags alongside brushes to build up loose texture, not just fine brushwork.",
+      "prompt": "What did Paint Like a Beast mainly focus on capturing?",
+      "answer": "Texture and movement",
+      "why": "The activities aimed to capture texture and movement through loose brushwork, not photo-realistic accuracy.",
       "options": [
-        "Sponges and rags",
-        "Rulers and tape",
-        "Cotton buds",
-        "Palette knives only"
+        "Texture and movement",
+        "Exact photo-realism",
+        "Precise outlines",
+        "Accurate proportions"
       ],
       "fresh": false
     },
@@ -92,7 +92,7 @@
       "id": "T4",
       "phase": "steady",
       "subject": "History",
-      "prompt": "Order these roles in Japan's feudal hierarchy, from most power to least",
+      "prompt": "Order these roles in Japan's feudal system by how much military obedience they owed upward",
       "block": {
         "label": "Drag It",
         "hue": "#FFB800",
@@ -102,21 +102,21 @@
       },
       "type": "order",
       "sequence": [
-        "Shogun",
-        "Daimyo",
         "Samurai",
-        "Peasants"
+        "Daimyo",
+        "Shogun",
+        "Emperor"
       ],
-      "top": "Most power",
-      "bot": "Least power",
-      "why": "Power ran Shogun, then Daimyo (regional lords), then Samurai (warriors serving them), then Peasants at the base.",
+      "top": "Owed most obedience",
+      "bot": "Owed least obedience",
+      "why": "Samurai owed direct military service to their daimyo, daimyo owed loyalty and troops to the shogun, the shogun answered only in name to the emperor, and the emperor owed obedience to no one.",
       "fresh": false
     },
     {
       "id": "T5",
       "phase": "steady",
       "subject": "History",
-      "prompt": "Order these steps of judging whether an event marks continuity or change, from first to last",
+      "prompt": "Order these steps of writing a continuity-and-change argument",
       "block": {
         "label": "Drag It",
         "hue": "#FFB800",
@@ -126,28 +126,28 @@
       },
       "type": "order",
       "sequence": [
-        "Describe the situation before",
-        "Describe the situation after",
-        "Identify what actually differs",
-        "Decide how significant the difference is"
+        "Describe the starting point",
+        "Describe the later point",
+        "Compare the two",
+        "Judge how much really changed"
       ],
       "top": "First",
       "bot": "Last",
-      "why": "To judge continuity and change you first describe before and after, then pinpoint what actually differs, then weigh how significant that difference really is.",
+      "why": "A strong continuity-and-change argument starts by describing then and now, compares them directly, and finishes by judging the real extent of change.",
       "fresh": false
     },
     {
       "id": "T6",
       "phase": "steady",
       "subject": "English",
-      "prompt": "What does Prince Escalus threaten if the families fight in Verona's streets again?",
-      "answer": "Death",
-      "why": "Escalus declares that anyone caught brawling again will be put to death — he's trying to end the feud with the harshest possible threat.",
+      "prompt": "What poetic form does Shakespeare use for the Prologue?",
+      "answer": "Sonnet",
+      "why": "The Prologue is written as a sonnet, a 14-line poem with a strict rhyme scheme — a formal way to open the tragedy.",
       "options": [
-        "Death",
-        "Banishment",
-        "A heavy fine",
-        "Imprisonment"
+        "Sonnet",
+        "Haiku",
+        "Free verse",
+        "Ballad"
       ],
       "fresh": false
     },
@@ -155,14 +155,14 @@
       "id": "T7",
       "phase": "steady",
       "subject": "English",
-      "prompt": "Roughly what years did Shakespeare live, birth to death?",
-      "answer": "1564-1616",
-      "why": "Shakespeare was born in 1564 and died in 1616, placing his life firmly in the Elizabethan and early Jacobean era.",
+      "prompt": "What relation was Juliet to Romeo's family's rivals, the Capulets?",
+      "answer": "She was a Capulet",
+      "why": "Juliet is a Capulet, the family locked in a feud with Romeo's family, the Montagues — this rivalry is the whole source of the play's conflict.",
       "options": [
-        "1564-1616",
-        "1600-1660",
-        "1500-1550",
-        "1616-1670"
+        "She was a Capulet",
+        "She was a Montague",
+        "She was unrelated",
+        "She was the Prince's daughter"
       ],
       "fresh": false
     },
