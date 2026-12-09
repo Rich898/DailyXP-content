@@ -1,15 +1,15 @@
 {
   "student": "y9",
-  "date": "2026-12-04",
-  "day": "FRI",
-  "tag": "R19.5 · BATTLEGROUND",
-  "title": "DailyXP · FRI 2026-12-04",
+  "date": "2026-12-09",
+  "day": "WED",
+  "tag": "R20.3",
+  "title": "DailyXP · WED 2026-12-09",
   "questions": [
     {
       "id": "S1",
       "phase": "speed",
-      "subject": "Food Technology",
-      "prompt": "Choosing food based on religious rules",
+      "subject": "Science",
+      "prompt": "A reaction in a sealed, closed flask: total mass changes",
       "block": {
         "label": "Swipe Sort",
         "hue": "#39A7DE",
@@ -18,17 +18,17 @@
         "cta": "Start swiping →"
       },
       "type": "swipe",
-      "left": "Food Selection",
-      "right": "Not Food Selection",
-      "answer": "Food Selection",
-      "why": "Food selection covers every reason behind a food choice, including religious or cultural rules, not just what's in the trolley.",
+      "left": "True",
+      "right": "False",
+      "answer": "False",
+      "why": "Mass is conserved in a closed system — atoms are only rearranged, none are lost, so total mass stays the same.",
       "fresh": false
     },
     {
       "id": "S2",
       "phase": "speed",
-      "subject": "Food Technology",
-      "prompt": "Vitamins help the body work properly",
+      "subject": "History",
+      "prompt": "Japan's army wanted a quick, total victory over China in 1937",
       "block": {
         "label": "Swipe Sort",
         "hue": "#39A7DE",
@@ -40,14 +40,232 @@
       "left": "True",
       "right": "False",
       "answer": "True",
-      "why": "Vitamins and minerals are needed in small amounts but are essential for the body to function properly.",
+      "why": "Japan's military aimed to crush Chinese resistance fast and force total submission, which was part of the strategic thinking behind the massacre — not just random cruelty.",
+      "fresh": false
+    },
+    {
+      "id": "S3",
+      "phase": "speed",
+      "subject": "Food Technology",
+      "prompt": "A person's income has no effect on what food they buy",
+      "block": {
+        "label": "Swipe Sort",
+        "hue": "#39A7DE",
+        "icon": "⇆",
+        "sub": "Flick each card up into its bucket",
+        "cta": "Start swiping →"
+      },
+      "type": "swipe",
+      "left": "True",
+      "right": "False",
+      "answer": "False",
+      "why": "Income directly limits or expands food choices — cost is one of the main factors shaping what people can afford to select.",
+      "fresh": false
+    },
+    {
+      "id": "S4",
+      "phase": "speed",
+      "subject": "Food Technology",
+      "prompt": "Food can help the body fight off disease",
+      "block": {
+        "label": "Swipe Sort",
+        "hue": "#39A7DE",
+        "icon": "⇆",
+        "sub": "Flick each card up into its bucket",
+        "cta": "Start swiping →"
+      },
+      "type": "swipe",
+      "left": "True",
+      "right": "False",
+      "answer": "True",
+      "why": "Nutrients like vitamins and minerals support the immune system, so food plays a real role in protecting the body from illness.",
+      "fresh": false
+    },
+    {
+      "id": "S5",
+      "phase": "speed",
+      "subject": "Food Technology",
+      "prompt": "Why does a balanced diet need several different food groups?",
+      "block": {
+        "label": "Quick Recall",
+        "hue": "#16E08C",
+        "icon": "●",
+        "sub": "Four options, one answer — keep it fast",
+        "cta": "Keep going →"
+      },
+      "answer": "Each group gives different nutrients",
+      "why": "No single food group supplies everything the body needs, so a balanced diet mixes groups to cover energy, growth, and repair.",
+      "options": [
+        "Each group gives different nutrients",
+        "Variety stops meals tasting boring",
+        "One food group has every nutrient",
+        "Shops only sell food in groups"
+      ],
+      "fresh": false
+    },
+    {
+      "id": "S6",
+      "phase": "speed",
+      "subject": "Commerce",
+      "prompt": "Editing the final cut of a promo video is part of which task?",
+      "block": {
+        "label": "Quick Recall",
+        "hue": "#16E08C",
+        "icon": "●",
+        "sub": "Four options, one answer — keep it fast",
+        "cta": "Keep going →"
+      },
+      "answer": "Content creation",
+      "why": "Editing shapes the raw footage into the finished video, so it sits inside content creation alongside filming and scripting.",
+      "options": [
+        "Content creation",
+        "Market research",
+        "Budget planning",
+        "Audience testing"
+      ],
+      "fresh": false
+    },
+    {
+      "id": "S7",
+      "phase": "speed",
+      "subject": "English",
+      "prompt": "Which prison did Oscar Wilde serve most of his sentence in after 1895?",
+      "block": {
+        "label": "Quick Recall",
+        "hue": "#16E08C",
+        "icon": "●",
+        "sub": "Four options, one answer — keep it fast",
+        "cta": "Keep going →"
+      },
+      "answer": "Reading Gaol",
+      "why": "Wilde spent most of his two-year sentence at Reading Gaol, an experience he later wrote about in 'The Ballad of Reading Gaol'. He was briefly held at Pentonville and Wandsworth first.",
+      "options": [
+        "Reading Gaol",
+        "Pentonville Prison",
+        "Wandsworth Prison",
+        "Newgate Prison"
+      ],
+      "fresh": false
+    },
+    {
+      "id": "S8",
+      "phase": "speed",
+      "subject": "English",
+      "prompt": "What technique does satire often use to exaggerate flaws?",
+      "block": {
+        "label": "Quick Recall",
+        "hue": "#16E08C",
+        "icon": "●",
+        "sub": "Four options, one answer — keep it fast",
+        "cta": "Keep going →"
+      },
+      "answer": "Irony",
+      "why": "Satire often uses irony, saying one thing while meaning another, to highlight and mock flaws in people or society.",
+      "options": [
+        "Irony",
+        "Rhyme scheme",
+        "Flashback",
+        "Alliteration"
+      ],
+      "fresh": true
+    },
+    {
+      "id": "S9",
+      "phase": "speed",
+      "subject": "Maths",
+      "prompt": "A triangle has a base of 12 cm and a height of 6 cm. Slow down and work through it: what is its area?",
+      "block": {
+        "label": "Quick Recall",
+        "hue": "#16E08C",
+        "icon": "●",
+        "sub": "Four options, one answer — keep it fast",
+        "cta": "Keep going →"
+      },
+      "answer": "36 cm²",
+      "why": "Area = ½ × base × height = ½ × 12 × 6 = 36 cm². Halving is the step that's easy to rush past.",
+      "options": [
+        "36 cm²",
+        "72 cm²",
+        "18 cm²",
+        "48 cm²"
+      ],
+      "fresh": false,
+      "repair": true
+    },
+    {
+      "id": "S10",
+      "phase": "speed",
+      "subject": "Maths",
+      "prompt": "A closed cylinder has radius 3 cm and height 10 cm. What is its total surface area? (use π ≈ 3.14)",
+      "block": {
+        "label": "Scrub It",
+        "hue": "#B18CFF",
+        "icon": "⌫",
+        "sub": "Rub out the wrong answers with your finger",
+        "cta": "Start scrubbing →"
+      },
+      "answer": "244.9 cm²",
+      "why": "Total surface area = curved area (2πrh = 188.4) plus two circular ends (2πr² = 56.5), giving about 244.9 cm². Forgetting the ends is the common slip.",
+      "options": [
+        "244.9 cm²",
+        "188.4 cm²",
+        "122.5 cm²",
+        "282.6 cm²"
+      ],
+      "mode": "scrub",
+      "fresh": false
+    },
+    {
+      "id": "S11",
+      "phase": "speed",
+      "subject": "Geography",
+      "prompt": "What was the slogan behind Australia's post-WWII mass immigration drive?",
+      "block": {
+        "label": "Scrub It",
+        "hue": "#B18CFF",
+        "icon": "⌫",
+        "sub": "Rub out the wrong answers with your finger",
+        "cta": "Start scrubbing →"
+      },
+      "answer": "Populate or Perish",
+      "why": "After WWII, Australia feared it was too empty to defend, so it adopted 'Populate or Perish' to justify bringing in large numbers of migrants.",
+      "options": [
+        "Populate or Perish",
+        "White Australia Policy",
+        "Fair Go for All",
+        "Advance Australia"
+      ],
+      "mode": "scrub",
+      "fresh": false
+    },
+    {
+      "id": "S12",
+      "phase": "speed",
+      "subject": "History",
+      "prompt": "Where did Hitler's 1923 Munich Putsch march begin?",
+      "block": {
+        "label": "Scrub It",
+        "hue": "#B18CFF",
+        "icon": "⌫",
+        "sub": "Rub out the wrong answers with your finger",
+        "cta": "Start scrubbing →"
+      },
+      "answer": "A Munich beer hall",
+      "why": "Hitler launched the Putsch from a Munich beer hall, where he announced the revolution before marching through the city, which is why it's called the Beer Hall Putsch.",
+      "options": [
+        "A Munich beer hall",
+        "A Berlin parliament building",
+        "A Munich army barracks",
+        "A Nuremberg rally ground"
+      ],
+      "mode": "scrub",
       "fresh": false
     },
     {
       "id": "T1",
       "phase": "steady",
       "subject": "Maths",
-      "prompt": "A triangle has a base of 11 cm and a height of 10 cm. Work through it calmly: what is its area?",
+      "prompt": "A triangle has a base of 20 cm and a height of 10 cm. Slow down and work through it step by step: what is its area?",
       "block": {
         "label": "Numeric",
         "hue": "#14C7C7",
@@ -56,39 +274,34 @@
         "cta": "Start →"
       },
       "type": "numeric",
-      "answer": 55,
+      "answer": 100,
       "calc": false,
       "pre": "",
       "post": " cm²",
-      "why": "Area = ½ × base × height = ½ × 11 × 10 = 55 cm². Halve before multiplying, don't rush straight to base × height.",
+      "why": "Area = ½ × base × height = ½ × 20 × 10 = 100 cm². Say the formula before multiplying so you don't skip the halving step.",
       "fresh": false
     },
     {
       "id": "T2",
       "phase": "steady",
-      "subject": "Science",
-      "prompt": "In a sealed container, 45g of reactants react completely. What is the mass of the products?",
-      "block": {
-        "label": "Short Answer",
-        "hue": "#E0559B",
-        "icon": "✎",
-        "sub": "Type it — spelling never counts",
-        "cta": "Start →"
-      },
-      "type": "text",
-      "accept": [
-        "45",
-        "45g",
-        "45 g"
+      "subject": "English",
+      "prompt": "From a while back — in Lord of the Flies, which boy first finds the conch shell?",
+      "answer": "Piggy",
+      "why": "Piggy spots the conch in the lagoon and tells Ralph how to blow it, though it is Ralph who actually sounds it to call the boys together.",
+      "options": [
+        "Piggy",
+        "Ralph",
+        "Jack",
+        "Simon"
       ],
-      "why": "Mass is conserved in a closed system, so the total mass of products equals the total mass of reactants: 45g.",
-      "fresh": false
+      "fresh": false,
+      "throwback": true
     },
     {
       "id": "T3",
       "phase": "steady",
       "subject": "Science",
-      "prompt": "What is it called when a gas forms and causes fizzing during a reaction?",
+      "prompt": "What law states that mass cannot be created or destroyed in a chemical reaction?",
       "block": {
         "label": "Short Answer",
         "hue": "#E0559B",
@@ -98,83 +311,68 @@
       },
       "type": "text",
       "accept": [
-        "bubbling",
-        "effervescence",
-        "gas production"
+        "conservation of mass",
+        "law of conservation of mass"
       ],
-      "why": "Fizzing or bubbling shows a gas is being produced, which is one clear sign a chemical reaction has happened.",
+      "why": "The Law of Conservation of Mass says atoms are rearranged but not created or destroyed, so total mass stays the same in a closed system.",
       "fresh": false
     },
     {
       "id": "T4",
       "phase": "steady",
-      "subject": "PDHPE",
-      "prompt": "A snack ad shows a famous footballer enjoying chips after a match. What is this marketing technique called?",
-      "answer": "Celebrity endorsement",
-      "why": "Using a famous person to promote a product is a celebrity endorsement — it makes the snack seem more appealing by association, not because it's actually healthy.",
-      "options": [
-        "Celebrity endorsement",
-        "Price discount",
-        "Nutrition labelling",
-        "Market research"
+      "subject": "Science",
+      "prompt": "What do we call the fizzing seen when gas bubbles form during a reaction?",
+      "block": {
+        "label": "Short Answer",
+        "hue": "#E0559B",
+        "icon": "✎",
+        "sub": "Type it — spelling never counts",
+        "cta": "Start →"
+      },
+      "type": "text",
+      "accept": [
+        "effervescence",
+        "fizzing",
+        "bubbling"
       ],
+      "why": "Effervescence is the fizzing or bubbling caused by a gas being released, a visible clue that a chemical reaction is happening.",
       "fresh": false
     },
     {
       "id": "T5",
       "phase": "steady",
       "subject": "PDHPE",
-      "prompt": "On a nutrition label, which nutrient is usually highest in a packet of chips?",
-      "answer": "Fat",
-      "why": "Chips are fried, so fat is usually the dominant nutrient on the label, not protein or fibre — that's why they're so energy-dense.",
+      "prompt": "What does a 'limited time only' label on a snack mainly encourage shoppers to do?",
+      "answer": "Buy it quickly",
+      "why": "Phrases like 'limited time only' create urgency, pushing shoppers to buy fast without stopping to compare or think it through.",
       "options": [
-        "Fat",
-        "Protein",
-        "Fibre",
-        "Vitamin C"
+        "Buy it quickly",
+        "Compare its price",
+        "Check its ingredients",
+        "Wait for a sale"
       ],
       "fresh": false
     },
     {
       "id": "T6",
       "phase": "steady",
-      "subject": "Science",
-      "prompt": "What do we call the new substances formed after a chemical reaction finishes?",
-      "block": {
-        "label": "Short Answer",
-        "hue": "#E0559B",
-        "icon": "✎",
-        "sub": "Type it — spelling never counts",
-        "cta": "Start →"
-      },
-      "type": "text",
-      "accept": [
-        "products",
-        "product"
-      ],
-      "why": "The substances made at the end of a reaction are called products, while the starting substances are called reactants.",
-      "fresh": false
-    },
-    {
-      "id": "T7",
-      "phase": "steady",
       "subject": "PDHPE",
-      "prompt": "Which tool shows the recommended proportions of food groups in a healthy diet?",
-      "answer": "The eatwell plate",
-      "why": "The eatwell plate is the visual guide showing how much of each food group should make up a balanced diet, unlike a label which only describes one product.",
+      "prompt": "On a nutrition label, which nutrient is often linked to high blood pressure if eaten in excess?",
+      "answer": "Sodium",
+      "why": "Sodium (salt) raises blood pressure when eaten too much, so nutrition labels list it separately so shoppers can keep track.",
       "options": [
-        "The eatwell plate",
-        "A nutrition label",
-        "A recipe book",
-        "A calorie counter"
+        "Sodium",
+        "Fibre",
+        "Vitamin C",
+        "Calcium"
       ],
       "fresh": false
     },
     {
       "id": "TB1",
       "phase": "teach",
-      "subject": "Food Technology",
-      "prompt": "A friend says 'food selection' just means choosing what's cheapest at the shop. Explain what they're missing, and name two other real factors that actually shape what people eat."
+      "subject": "PDHPE",
+      "prompt": "Explain how a marketing technique, like a celebrity endorsement, could lead a teenager to choose a less healthy snack even if a healthier option is available."
     }
   ]
 }
