@@ -1,15 +1,15 @@
 {
   "student": "y9",
-  "date": "2026-12-09",
-  "day": "WED",
-  "tag": "R20.3",
-  "title": "DailyXP · WED 2026-12-09",
+  "date": "2026-12-10",
+  "day": "THU",
+  "tag": "R20.4",
+  "title": "DailyXP · THU 2026-12-10",
   "questions": [
     {
       "id": "S1",
       "phase": "speed",
       "subject": "Science",
-      "prompt": "A reaction in a sealed, closed flask: total mass changes",
+      "prompt": "A reaction in an open dish releases gas, and the dish weighs less afterward",
       "block": {
         "label": "Swipe Sort",
         "hue": "#39A7DE",
@@ -18,17 +18,17 @@
         "cta": "Start swiping →"
       },
       "type": "swipe",
-      "left": "True",
-      "right": "False",
-      "answer": "False",
-      "why": "Mass is conserved in a closed system — atoms are only rearranged, none are lost, so total mass stays the same.",
+      "left": "Mass lost",
+      "right": "Mass conserved",
+      "answer": "Mass conserved",
+      "why": "Mass is still conserved overall — the gas escaped into the air, so the dish alone appears lighter even though no mass was truly destroyed.",
       "fresh": false
     },
     {
       "id": "S2",
       "phase": "speed",
       "subject": "History",
-      "prompt": "Japan's army wanted a quick, total victory over China in 1937",
+      "prompt": "The Nanjing Massacre took place in 1937",
       "block": {
         "label": "Swipe Sort",
         "hue": "#39A7DE",
@@ -40,33 +40,14 @@
       "left": "True",
       "right": "False",
       "answer": "True",
-      "why": "Japan's military aimed to crush Chinese resistance fast and force total submission, which was part of the strategic thinking behind the massacre — not just random cruelty.",
+      "why": "True — Japanese forces captured Nanjing in December 1937 and the massacre took place over the following weeks.",
       "fresh": false
     },
     {
       "id": "S3",
       "phase": "speed",
       "subject": "Food Technology",
-      "prompt": "A person's income has no effect on what food they buy",
-      "block": {
-        "label": "Swipe Sort",
-        "hue": "#39A7DE",
-        "icon": "⇆",
-        "sub": "Flick each card up into its bucket",
-        "cta": "Start swiping →"
-      },
-      "type": "swipe",
-      "left": "True",
-      "right": "False",
-      "answer": "False",
-      "why": "Income directly limits or expands food choices — cost is one of the main factors shaping what people can afford to select.",
-      "fresh": false
-    },
-    {
-      "id": "S4",
-      "phase": "speed",
-      "subject": "Food Technology",
-      "prompt": "Food can help the body fight off disease",
+      "prompt": "A person's culture can shape which foods they choose",
       "block": {
         "label": "Swipe Sort",
         "hue": "#39A7DE",
@@ -78,14 +59,33 @@
       "left": "True",
       "right": "False",
       "answer": "True",
-      "why": "Nutrients like vitamins and minerals support the immune system, so food plays a real role in protecting the body from illness.",
+      "why": "True — culture, alongside religion, cost and taste, is one of the real factors shaping food selection.",
+      "fresh": false
+    },
+    {
+      "id": "S4",
+      "phase": "speed",
+      "subject": "Food Technology",
+      "prompt": "Food helps the body grow and repair cells",
+      "block": {
+        "label": "Swipe Sort",
+        "hue": "#39A7DE",
+        "icon": "⇆",
+        "sub": "Flick each card up into its bucket",
+        "cta": "Start swiping →"
+      },
+      "type": "swipe",
+      "left": "True",
+      "right": "False",
+      "answer": "True",
+      "why": "True — besides energy, food supplies protein and other nutrients the body uses to grow and repair itself.",
       "fresh": false
     },
     {
       "id": "S5",
       "phase": "speed",
       "subject": "Food Technology",
-      "prompt": "Why does a balanced diet need several different food groups?",
+      "prompt": "What is the Eatwell Plate mainly used to show?",
       "block": {
         "label": "Quick Recall",
         "hue": "#16E08C",
@@ -93,13 +93,13 @@
         "sub": "Four options, one answer — keep it fast",
         "cta": "Keep going →"
       },
-      "answer": "Each group gives different nutrients",
-      "why": "No single food group supplies everything the body needs, so a balanced diet mixes groups to cover energy, growth, and repair.",
+      "answer": "Food group proportions",
+      "why": "The Eatwell Plate is a model that shows the proportions of each food group needed for a balanced diet, helping people picture how much of each type they should eat.",
       "options": [
-        "Each group gives different nutrients",
-        "Variety stops meals tasting boring",
-        "One food group has every nutrient",
-        "Shops only sell food in groups"
+        "Food group proportions",
+        "Daily calorie limits",
+        "Recommended exercise",
+        "Food expiry guidelines"
       ],
       "fresh": false
     },
@@ -107,7 +107,7 @@
       "id": "S6",
       "phase": "speed",
       "subject": "Commerce",
-      "prompt": "Editing the final cut of a promo video is part of which task?",
+      "prompt": "Editing the finished footage into a final cut falls under which task?",
       "block": {
         "label": "Quick Recall",
         "hue": "#16E08C",
@@ -116,12 +116,12 @@
         "cta": "Keep going →"
       },
       "answer": "Content creation",
-      "why": "Editing shapes the raw footage into the finished video, so it sits inside content creation alongside filming and scripting.",
+      "why": "Editing raw footage into a finished video is part of making the content itself, so it falls under content creation.",
       "options": [
         "Content creation",
         "Market research",
-        "Budget planning",
-        "Audience testing"
+        "Online testing",
+        "Financial planning"
       ],
       "fresh": false
     },
@@ -129,7 +129,7 @@
       "id": "S7",
       "phase": "speed",
       "subject": "English",
-      "prompt": "Which prison did Oscar Wilde serve most of his sentence in after 1895?",
+      "prompt": "Which English university did Oscar Wilde attend after studying in Dublin?",
       "block": {
         "label": "Quick Recall",
         "hue": "#16E08C",
@@ -137,13 +137,13 @@
         "sub": "Four options, one answer — keep it fast",
         "cta": "Keep going →"
       },
-      "answer": "Reading Gaol",
-      "why": "Wilde spent most of his two-year sentence at Reading Gaol, an experience he later wrote about in 'The Ballad of Reading Gaol'. He was briefly held at Pentonville and Wandsworth first.",
+      "answer": "Oxford",
+      "why": "Oscar Wilde studied at Trinity College Dublin before moving to Oxford, where his wit and reputation grew.",
       "options": [
-        "Reading Gaol",
-        "Pentonville Prison",
-        "Wandsworth Prison",
-        "Newgate Prison"
+        "Oxford",
+        "Cambridge",
+        "Durham",
+        "York"
       ],
       "fresh": false
     },
@@ -151,7 +151,7 @@
       "id": "S8",
       "phase": "speed",
       "subject": "English",
-      "prompt": "What technique does satire often use to exaggerate flaws?",
+      "prompt": "What is satire's main purpose, beyond entertainment?",
       "block": {
         "label": "Quick Recall",
         "hue": "#16E08C",
@@ -159,13 +159,13 @@
         "sub": "Four options, one answer — keep it fast",
         "cta": "Keep going →"
       },
-      "answer": "Irony",
-      "why": "Satire often uses irony, saying one thing while meaning another, to highlight and mock flaws in people or society.",
+      "answer": "Criticise society",
+      "why": "Satire uses humour and exaggeration mainly to criticise people, institutions, or society, not just to entertain.",
       "options": [
-        "Irony",
-        "Rhyme scheme",
-        "Flashback",
-        "Alliteration"
+        "Criticise society",
+        "Describe nature",
+        "Teach grammar",
+        "Record history"
       ],
       "fresh": true
     },
@@ -173,7 +173,7 @@
       "id": "S9",
       "phase": "speed",
       "subject": "Maths",
-      "prompt": "A triangle has a base of 12 cm and a height of 6 cm. Slow down and work through it: what is its area?",
+      "prompt": "A triangle has a base of 10 cm and a height of 7 cm. Slow down and work it through: what is its area?",
       "block": {
         "label": "Quick Recall",
         "hue": "#16E08C",
@@ -181,13 +181,13 @@
         "sub": "Four options, one answer — keep it fast",
         "cta": "Keep going →"
       },
-      "answer": "36 cm²",
-      "why": "Area = ½ × base × height = ½ × 12 × 6 = 36 cm². Halving is the step that's easy to rush past.",
+      "answer": "35 cm²",
+      "why": "Area of a triangle is ½ × base × height, so ½ × 10 × 7 = 35 cm² — halving is the step rushing often skips.",
       "options": [
-        "36 cm²",
-        "72 cm²",
-        "18 cm²",
-        "48 cm²"
+        "35 cm²",
+        "70 cm²",
+        "17 cm²",
+        "40 cm²"
       ],
       "fresh": false,
       "repair": true
@@ -196,7 +196,7 @@
       "id": "S10",
       "phase": "speed",
       "subject": "Maths",
-      "prompt": "A closed cylinder has radius 3 cm and height 10 cm. What is its total surface area? (use π ≈ 3.14)",
+      "prompt": "A cylinder has radius 6 cm and height 15 cm. What is its curved surface area? (use π ≈ 3.14, round to 1 decimal place)",
       "block": {
         "label": "Scrub It",
         "hue": "#B18CFF",
@@ -204,12 +204,12 @@
         "sub": "Rub out the wrong answers with your finger",
         "cta": "Start scrubbing →"
       },
-      "answer": "244.9 cm²",
-      "why": "Total surface area = curved area (2πrh = 188.4) plus two circular ends (2πr² = 56.5), giving about 244.9 cm². Forgetting the ends is the common slip.",
+      "answer": "565.2 cm²",
+      "why": "Curved surface area = 2πrh = 2(3.14)(6)(15) = 565.2 cm² — this formula only covers the curved side, not the two circular ends.",
       "options": [
-        "244.9 cm²",
-        "188.4 cm²",
-        "122.5 cm²",
+        "565.2 cm²",
+        "113.0 cm²",
+        "678.2 cm²",
         "282.6 cm²"
       ],
       "mode": "scrub",
@@ -219,7 +219,7 @@
       "id": "S11",
       "phase": "speed",
       "subject": "Geography",
-      "prompt": "What was the slogan behind Australia's post-WWII mass immigration drive?",
+      "prompt": "Before the 1970s, which group did Australia's immigration policy mainly favour?",
       "block": {
         "label": "Scrub It",
         "hue": "#B18CFF",
@@ -227,13 +227,13 @@
         "sub": "Rub out the wrong answers with your finger",
         "cta": "Start scrubbing →"
       },
-      "answer": "Populate or Perish",
-      "why": "After WWII, Australia feared it was too empty to defend, so it adopted 'Populate or Perish' to justify bringing in large numbers of migrants.",
+      "answer": "White Europeans",
+      "why": "Before the 1970s, the White Australia Policy mainly favoured white European migrants, restricting entry for other groups.",
       "options": [
-        "Populate or Perish",
-        "White Australia Policy",
-        "Fair Go for All",
-        "Advance Australia"
+        "White Europeans",
+        "Skilled Asians",
+        "Pacific Islanders",
+        "Refugees only"
       ],
       "mode": "scrub",
       "fresh": false
@@ -242,7 +242,7 @@
       "id": "S12",
       "phase": "speed",
       "subject": "History",
-      "prompt": "Where did Hitler's 1923 Munich Putsch march begin?",
+      "prompt": "Where did Hitler's 1923 Munich Putsch march set out from?",
       "block": {
         "label": "Scrub It",
         "hue": "#B18CFF",
@@ -250,13 +250,13 @@
         "sub": "Rub out the wrong answers with your finger",
         "cta": "Start scrubbing →"
       },
-      "answer": "A Munich beer hall",
-      "why": "Hitler launched the Putsch from a Munich beer hall, where he announced the revolution before marching through the city, which is why it's called the Beer Hall Putsch.",
+      "answer": "A beer hall",
+      "why": "The putsch began at a beer hall in Munich, where Hitler announced his attempt to seize power, giving the event its name.",
       "options": [
-        "A Munich beer hall",
-        "A Berlin parliament building",
-        "A Munich army barracks",
-        "A Nuremberg rally ground"
+        "A beer hall",
+        "A railway station",
+        "A army barracks",
+        "A town hall"
       ],
       "mode": "scrub",
       "fresh": false
@@ -265,7 +265,7 @@
       "id": "T1",
       "phase": "steady",
       "subject": "Maths",
-      "prompt": "A triangle has a base of 20 cm and a height of 10 cm. Slow down and work through it step by step: what is its area?",
+      "prompt": "A triangle has a base of 9 cm and a height of 6 cm. Slow down and work through it step by step: what is its area?",
       "block": {
         "label": "Numeric",
         "hue": "#14C7C7",
@@ -274,25 +274,25 @@
         "cta": "Start →"
       },
       "type": "numeric",
-      "answer": 100,
+      "answer": 27,
       "calc": false,
       "pre": "",
       "post": " cm²",
-      "why": "Area = ½ × base × height = ½ × 20 × 10 = 100 cm². Say the formula before multiplying so you don't skip the halving step.",
+      "why": "Area is ½ × base × height, so ½ × 9 × 6 = 27 cm² — say the formula first so the ½ isn't rushed past.",
       "fresh": false
     },
     {
       "id": "T2",
       "phase": "steady",
       "subject": "English",
-      "prompt": "From a while back — in Lord of the Flies, which boy first finds the conch shell?",
-      "answer": "Piggy",
-      "why": "Piggy spots the conch in the lagoon and tells Ralph how to blow it, though it is Ralph who actually sounds it to call the boys together.",
+      "prompt": "From a while back — in Lord of the Flies, what does the killing of Simon mainly reveal about the boys?",
+      "answer": "Savagery has taken hold",
+      "why": "Simon's death in a frenzied mob attack shows how far the boys' civilised instincts have collapsed into mindless, savage violence.",
       "options": [
-        "Piggy",
-        "Ralph",
-        "Jack",
-        "Simon"
+        "Savagery has taken hold",
+        "They respected Simon",
+        "They feared Ralph",
+        "They planned the murder"
       ],
       "fresh": false,
       "throwback": true
@@ -301,7 +301,7 @@
       "id": "T3",
       "phase": "steady",
       "subject": "Science",
-      "prompt": "What law states that mass cannot be created or destroyed in a chemical reaction?",
+      "prompt": "A reaction happens in an open test tube and releases a gas. Has any mass actually been lost from the universe?",
       "block": {
         "label": "Short Answer",
         "hue": "#E0559B",
@@ -311,17 +311,17 @@
       },
       "type": "text",
       "accept": [
-        "conservation of mass",
-        "law of conservation of mass"
+        "no",
+        "no mass lost"
       ],
-      "why": "The Law of Conservation of Mass says atoms are rearranged but not created or destroyed, so total mass stays the same in a closed system.",
+      "why": "No — mass only seems to disappear because the gas escapes into the air; it still exists, so total mass is conserved overall.",
       "fresh": false
     },
     {
       "id": "T4",
       "phase": "steady",
       "subject": "Science",
-      "prompt": "What do we call the fizzing seen when gas bubbles form during a reaction?",
+      "prompt": "What is it called when a solid suddenly forms when two liquids react together?",
       "block": {
         "label": "Short Answer",
         "hue": "#E0559B",
@@ -331,25 +331,23 @@
       },
       "type": "text",
       "accept": [
-        "effervescence",
-        "fizzing",
-        "bubbling"
+        "precipitate"
       ],
-      "why": "Effervescence is the fizzing or bubbling caused by a gas being released, a visible clue that a chemical reaction is happening.",
+      "why": "A precipitate is a solid that forms unexpectedly when two liquids react, and it's one of the clear signs a chemical reaction has happened.",
       "fresh": false
     },
     {
       "id": "T5",
       "phase": "steady",
       "subject": "PDHPE",
-      "prompt": "What does a 'limited time only' label on a snack mainly encourage shoppers to do?",
-      "answer": "Buy it quickly",
-      "why": "Phrases like 'limited time only' create urgency, pushing shoppers to buy fast without stopping to compare or think it through.",
+      "prompt": "A drink ad shows a famous athlete celebrating with a sugary sports drink. What technique is this?",
+      "answer": "Celebrity endorsement",
+      "why": "Using a famous athlete to promote a product is celebrity endorsement — it links the product to success and admiration, not its actual health value.",
       "options": [
-        "Buy it quickly",
-        "Compare its price",
-        "Check its ingredients",
-        "Wait for a sale"
+        "Celebrity endorsement",
+        "Bulk discount offer",
+        "Nutritional labelling",
+        "Supermarket placement"
       ],
       "fresh": false
     },
@@ -357,14 +355,14 @@
       "id": "T6",
       "phase": "steady",
       "subject": "PDHPE",
-      "prompt": "On a nutrition label, which nutrient is often linked to high blood pressure if eaten in excess?",
-      "answer": "Sodium",
-      "why": "Sodium (salt) raises blood pressure when eaten too much, so nutrition labels list it separately so shoppers can keep track.",
+      "prompt": "On a nutrition label, which column lets you compare different brands fairly?",
+      "answer": "Per 100g",
+      "why": "The 'per 100g' column uses a fixed amount, so it lets you compare different products fairly, unlike 'per serving' which varies by pack.",
       "options": [
-        "Sodium",
-        "Fibre",
-        "Vitamin C",
-        "Calcium"
+        "Per 100g",
+        "Per serving",
+        "Daily intake %",
+        "Ingredients list"
       ],
       "fresh": false
     },
@@ -372,7 +370,7 @@
       "id": "TB1",
       "phase": "teach",
       "subject": "PDHPE",
-      "prompt": "Explain how a marketing technique, like a celebrity endorsement, could lead a teenager to choose a less healthy snack even if a healthier option is available."
+      "prompt": "Explain how a sports drink ad featuring a famous athlete could shape a teenager's food choice, even though the drink itself isn't a healthy option."
     }
   ]
 }
