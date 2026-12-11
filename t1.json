@@ -1,15 +1,15 @@
 {
   "student": "t1",
-  "date": "2026-12-04",
+  "date": "2026-12-11",
   "day": "FRI",
-  "tag": "T19.5 · BATTLEGROUND",
-  "title": "DailyXP · FRI 2026-12-04",
+  "tag": "T20.5 · BATTLEGROUND",
+  "title": "DailyXP · FRI 2026-12-11",
   "questions": [
     {
       "id": "S1",
       "phase": "speed",
       "subject": "Visual Arts",
-      "prompt": "Students used fine detail brushes to paint smooth, exact animals",
+      "prompt": "Painting fine, photo-realistic detail",
       "block": {
         "label": "Swipe Sort",
         "hue": "#39A7DE",
@@ -21,14 +21,14 @@
       "left": "True",
       "right": "False",
       "answer": "False",
-      "why": "False — Paint Like a Beast used bold, loose brushwork to capture movement and texture, not fine precise detail.",
+      "why": "Paint Like a Beast used bold, loose brushwork to capture movement and texture, not photo-realistic detail.",
       "fresh": false
     },
     {
       "id": "S2",
       "phase": "speed",
       "subject": "History",
-      "prompt": "A shogun held more real military power than the emperor",
+      "prompt": "The shogun's title could pass automatically to his son",
       "block": {
         "label": "Swipe Sort",
         "hue": "#39A7DE",
@@ -40,21 +40,21 @@
       "left": "True",
       "right": "False",
       "answer": "True",
-      "why": "True — the shogun ruled with real military and political power, while the emperor kept only a ceremonial title.",
+      "why": "Shogun was a hereditary title, usually passed down within a family line, unlike samurai rank which had to be earned through service.",
       "fresh": false
     },
     {
       "id": "T1",
       "phase": "steady",
       "subject": "English",
-      "prompt": "In Act 1 Scene 1, what title does Prince Escalus hold over Verona?",
-      "answer": "Prince",
-      "why": "Escalus is the Prince of Verona, the ruling authority who intervenes to stop the feud — he outranks both the Capulets and Montagues.",
+      "prompt": "What does Prince Escalus threaten if the families fight again in Act 1 Scene 1?",
+      "answer": "Death",
+      "why": "Prince Escalus declares that any further street brawling between the Capulets and Montagues will be punished by death, showing how seriously he takes the feud.",
       "options": [
-        "Prince",
-        "Duke",
-        "King",
-        "Lord Mayor"
+        "Death",
+        "Exile",
+        "A heavy fine",
+        "Imprisonment"
       ],
       "fresh": false
     },
@@ -62,14 +62,14 @@
       "id": "T2",
       "phase": "steady",
       "subject": "Music",
-      "prompt": "In C-Am-F-G, which chord is built on the sixth scale degree?",
-      "answer": "Am chord",
-      "why": "Am is built on the sixth scale degree, making it the 'vi' chord. C is the 'i' (tonic), F is the 'iv', and G is the 'v' in this progression.",
+      "prompt": "In C–Am–F–G, which chord is the tonic?",
+      "answer": "C",
+      "why": "C is the 'I', the home chord the progression is built around and resolves back to; Am, F and G are the vi, IV and V.",
       "options": [
-        "Am chord",
-        "C chord",
-        "F chord",
-        "G chord"
+        "C",
+        "Am",
+        "F",
+        "G"
       ],
       "fresh": false
     },
@@ -77,14 +77,14 @@
       "id": "T3",
       "phase": "steady",
       "subject": "Visual Arts",
-      "prompt": "What did Paint Like a Beast mainly focus on capturing?",
-      "answer": "Texture and movement",
-      "why": "The activities aimed to capture texture and movement through loose brushwork, not photo-realistic accuracy.",
+      "prompt": "What did students mainly use besides brushes to apply paint in Paint Like a Beast?",
+      "answer": "Sponges and rags",
+      "why": "Students used sponges and rags alongside brushes to create texture and loose marks, not rulers or tape, which would give crisp, controlled lines.",
       "options": [
-        "Texture and movement",
-        "Exact photo-realism",
-        "Precise outlines",
-        "Accurate proportions"
+        "Sponges and rags",
+        "Rulers and tape",
+        "Toothpicks only",
+        "Photographs only"
       ],
       "fresh": false
     },
@@ -92,7 +92,7 @@
       "id": "T4",
       "phase": "steady",
       "subject": "History",
-      "prompt": "Order these roles in Japan's feudal system by how much military obedience they owed upward",
+      "prompt": "Order these ranks by how much land each typically controlled",
       "block": {
         "label": "Drag It",
         "hue": "#FFB800",
@@ -102,21 +102,21 @@
       },
       "type": "order",
       "sequence": [
-        "Samurai",
-        "Daimyo",
         "Shogun",
-        "Emperor"
+        "Daimyo",
+        "Samurai",
+        "Peasant"
       ],
-      "top": "Owed most obedience",
-      "bot": "Owed least obedience",
-      "why": "Samurai owed direct military service to their daimyo, daimyo owed loyalty and troops to the shogun, the shogun answered only in name to the emperor, and the emperor owed obedience to no one.",
+      "top": "Most land",
+      "bot": "Least land",
+      "why": "The shogun claimed supreme authority over Japan, daimyo governed large regional estates granted by him, samurai held little or no land of their own as sworn warriors, and peasants worked land owned by others.",
       "fresh": false
     },
     {
       "id": "T5",
       "phase": "steady",
       "subject": "History",
-      "prompt": "Order these steps of writing a continuity-and-change argument",
+      "prompt": "Order these parts of a historical enquiry question, from broadest to most specific",
       "block": {
         "label": "Drag It",
         "hue": "#FFB800",
@@ -126,28 +126,28 @@
       },
       "type": "order",
       "sequence": [
-        "Describe the starting point",
-        "Describe the later point",
-        "Compare the two",
-        "Judge how much really changed"
+        "Time period",
+        "Theme or topic",
+        "Specific event",
+        "Precise question"
       ],
-      "top": "First",
-      "bot": "Last",
-      "why": "A strong continuity-and-change argument starts by describing then and now, compares them directly, and finishes by judging the real extent of change.",
+      "top": "Broadest",
+      "bot": "Most specific",
+      "why": "Good historical enquiry narrows from a broad time period, to a theme within it, to a specific event, down to a precise, answerable question — focus sharpens at each stage.",
       "fresh": false
     },
     {
       "id": "T6",
       "phase": "steady",
       "subject": "English",
-      "prompt": "What poetic form does Shakespeare use for the Prologue?",
-      "answer": "Sonnet",
-      "why": "The Prologue is written as a sonnet, a 14-line poem with a strict rhyme scheme — a formal way to open the tragedy.",
+      "prompt": "What does the Prince threaten if the families fight again in Act 1?",
+      "answer": "Death",
+      "why": "Prince Escalus declares that any future brawling in Verona's streets will be punished by death, raising the stakes for the feud.",
       "options": [
-        "Sonnet",
-        "Haiku",
-        "Free verse",
-        "Ballad"
+        "Death",
+        "Exile",
+        "A fine",
+        "Imprisonment"
       ],
       "fresh": false
     },
@@ -155,14 +155,14 @@
       "id": "T7",
       "phase": "steady",
       "subject": "English",
-      "prompt": "What relation was Juliet to Romeo's family's rivals, the Capulets?",
-      "answer": "She was a Capulet",
-      "why": "Juliet is a Capulet, the family locked in a feud with Romeo's family, the Montagues — this rivalry is the whole source of the play's conflict.",
+      "prompt": "Who wrote Romeo and Juliet?",
+      "answer": "William Shakespeare",
+      "why": "Romeo and Juliet was written by William Shakespeare; Christopher Marlowe was a rival playwright of the same era, often mistaken for Shakespeare.",
       "options": [
-        "She was a Capulet",
-        "She was a Montague",
-        "She was unrelated",
-        "She was the Prince's daughter"
+        "William Shakespeare",
+        "Christopher Marlowe",
+        "Geoffrey Chaucer",
+        "Ben Jonson"
       ],
       "fresh": false
     },
@@ -170,7 +170,7 @@
       "id": "TB1",
       "phase": "teach",
       "subject": "Music",
-      "prompt": "Explain why playing the same four chords, C-Am-F-G, but starting the sequence on Am instead of C, can make a song feel sadder, even though the chords used are identical."
+      "prompt": "Explain why playing the same four chords, C-Am-F-G, but starting the sequence on Am instead of C, can make a song feel sadder even though the chords used are identical."
     }
   ]
 }
