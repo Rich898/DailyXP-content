@@ -1,15 +1,15 @@
 {
   "student": "y8",
-  "date": "2026-11-27",
+  "date": "2026-12-11",
   "day": "FRI",
-  "tag": "H18.5 · BATTLEGROUND",
-  "title": "DailyXP · FRI 2026-11-27",
+  "tag": "H20.5 · BATTLEGROUND",
+  "title": "DailyXP · FRI 2026-12-11",
   "questions": [
     {
       "id": "S1",
       "phase": "speed",
       "subject": "Technology",
-      "prompt": "Radiata pine is chosen for the spice rack",
+      "prompt": "Radiata pine is a hardwood",
       "block": {
         "label": "Swipe Sort",
         "hue": "#39A7DE",
@@ -18,17 +18,17 @@
         "cta": "Start swiping →"
       },
       "type": "swipe",
-      "left": "Materials theory",
-      "right": "Design brief",
-      "answer": "Materials theory",
-      "why": "Choosing radiata pine is part of materials theory, not the design brief — the brief describes the storage need, not the material.",
+      "left": "True",
+      "right": "False",
+      "answer": "False",
+      "why": "Radiata pine is a softwood — fast-growing, light, and easy to work with, which is why it suits the spice rack build.",
       "fresh": false
     },
     {
       "id": "S2",
       "phase": "speed",
       "subject": "Japanese",
-      "prompt": "Juuyon",
+      "prompt": "'nana' means 7",
       "block": {
         "label": "Swipe Sort",
         "hue": "#39A7DE",
@@ -37,17 +37,17 @@
         "cta": "Start swiping →"
       },
       "type": "swipe",
-      "left": "14",
-      "right": "40",
-      "answer": "14",
-      "why": "Juuyon (十四) means 14 — juu (10) + yon (4). Don't confuse it with yonjuu (40), which reverses the order.",
+      "left": "True",
+      "right": "False",
+      "answer": "True",
+      "why": "'Nana' (七) is the Japanese number 7, used the same way in counting and prices.",
       "fresh": false
     },
     {
       "id": "T1",
       "phase": "steady",
       "subject": "Science",
-      "prompt": "A student changes the amount of water given to plants and measures their height, keeping pot size the same. What is the word for the variable that is deliberately changed?",
+      "prompt": "A test keeps pot size the same for every plant. What type of variable is pot size?",
       "block": {
         "label": "Short Answer",
         "hue": "#E0559B",
@@ -57,17 +57,17 @@
       },
       "type": "text",
       "accept": [
-        "independent variable",
-        "independent"
+        "controlled variable",
+        "controlled"
       ],
-      "why": "The independent variable is the one YOU change on purpose (amount of water). The dependent variable is what you measure (height), and the controlled variable is what you keep the same (pot size).",
+      "why": "Anything deliberately kept the same across all groups is the controlled variable — it stops other factors from affecting the result.",
       "fresh": false
     },
     {
       "id": "T2",
       "phase": "steady",
       "subject": "History",
-      "prompt": "Order these shogunate groups by how much land they personally farmed",
+      "prompt": "Order these roles by real power in the shogunate system",
       "block": {
         "label": "Drag It",
         "hue": "#FFB800",
@@ -77,28 +77,28 @@
       },
       "type": "order",
       "sequence": [
-        "Peasants",
-        "Samurai",
+        "Shogun",
         "Daimyo",
-        "Shogun"
+        "Samurai",
+        "Peasants"
       ],
-      "top": "Most farming",
-      "bot": "Least farming",
-      "why": "Peasants did the actual farm labour; samurai served as warriors rather than farmers; daimyo owned and managed land through others; the shogun ruled over all of it without working any land himself.",
+      "top": "Most power",
+      "bot": "Least power",
+      "why": "The shogun held true political and military control, with daimyo (lords) below him, samurai serving the daimyo, and peasants at the bottom — the emperor was a figurehead outside this power chain.",
       "fresh": false
     },
     {
       "id": "T3",
       "phase": "steady",
       "subject": "Technology",
-      "prompt": "What should a spice rack's design brief describe before choosing the material?",
+      "prompt": "What should a spice rack's design brief describe first?",
       "answer": "The storage need",
-      "why": "A design brief must first describe the storage need the product solves, before any material like radiata pine is chosen — otherwise the design might not fit the real problem.",
+      "why": "A good design brief starts with the problem to solve — like messy spice storage — before any material or finish decisions are made.",
       "options": [
         "The storage need",
-        "The sanding grit",
-        "The glue type",
-        "The paint colour"
+        "The exact timber cost",
+        "The sandpaper grit",
+        "The finish colour"
       ],
       "fresh": false
     },
@@ -106,14 +106,14 @@
       "id": "T4",
       "phase": "steady",
       "subject": "Technology",
-      "prompt": "What grit of sandpaper should you finish with for the smoothest surface?",
-      "answer": "Fine grit",
-      "why": "You always finish with fine grit sandpaper to leave the smoothest surface — coarse grit is only for removing rough material early on, not for a final finish.",
+      "prompt": "Why is timber sanded before adding a finish?",
+      "answer": "So the finish sits smoothly",
+      "why": "Sanding removes rough grain and marks so the finish goes on evenly, without trapping bumps or scratches underneath.",
       "options": [
-        "Fine grit",
-        "Coarse grit",
-        "Medium grit",
-        "Any grit works"
+        "So the finish sits smoothly",
+        "So the glue dries faster",
+        "So the wood changes colour",
+        "So the joints fit tighter"
       ],
       "fresh": false
     },
@@ -121,14 +121,14 @@
       "id": "T5",
       "phase": "steady",
       "subject": "Japanese",
-      "prompt": "How do you say '20' yen in Japanese?",
-      "answer": "Nijuu",
-      "why": "Nijuu (二十) means 20 — ni (2) + juu (10). Nihyaku is 200, a common mix-up between tens and hundreds.",
+      "prompt": "How do you say '7' yen in Japanese?",
+      "answer": "nana",
+      "why": "Nana means 7. Kyuu is 9, hachi is 8, and roku is 6 — these single-digit numbers are easy to mix up.",
       "options": [
-        "Nijuu",
-        "Juuni",
-        "Ninjuu",
-        "Nihyaku"
+        "nana",
+        "kyuu",
+        "hachi",
+        "roku"
       ],
       "fresh": false
     },
@@ -136,14 +136,14 @@
       "id": "T6",
       "phase": "steady",
       "subject": "Japanese",
-      "prompt": "How do you say '300' in Japanese?",
-      "answer": "Sanbyaku",
-      "why": "Sanbyaku means 300 (san + hyaku, hundred). Sanjuu is 30 and sanzen is 3,000 — easy to confuse the hundreds, tens, and thousands endings.",
+      "prompt": "How do you say '500' in Japanese?",
+      "answer": "gohyaku",
+      "why": "Gohyaku means 500 (go=5 + hyaku=hundred). Nihyaku is 200, gosen would wrongly mix 5 with the thousands word, and goju means 50.",
       "options": [
-        "Sanbyaku",
-        "Sanjuu",
-        "Sanzen",
-        "Nihyaku"
+        "gohyaku",
+        "nihyaku",
+        "gosen",
+        "goju"
       ],
       "fresh": false
     },
@@ -151,7 +151,7 @@
       "id": "T7",
       "phase": "steady",
       "subject": "History",
-      "prompt": "Order these by how power could be legally removed, from most power to least",
+      "prompt": "Order this chain from root cause to final consequence: higher taxes, peasant anger, a tax revolt, royal reform",
       "block": {
         "label": "Drag It",
         "hue": "#FFB800",
@@ -161,21 +161,21 @@
       },
       "type": "order",
       "sequence": [
-        "Monarch",
-        "Noble lords",
-        "Knights",
-        "Peasants"
+        "Higher taxes",
+        "Peasant anger",
+        "Tax revolt",
+        "Royal reform"
       ],
-      "top": "Most power",
-      "bot": "Least power",
-      "why": "A monarch could lose a throne through rebellion or law, nobles could lose lands and titles, knights could lose service and status, and peasants held no formal power to lose at all.",
+      "top": "Root cause",
+      "bot": "Final consequence",
+      "why": "The root cause (higher taxes) builds anger, which sparks the trigger event (revolt), leading to the final consequence (reform) — cause and consequence form a chain, not one single fact.",
       "fresh": false
     },
     {
       "id": "TB1",
       "phase": "teach",
       "subject": "History",
-      "prompt": "A classmate says 'the shogun was just a servant who followed the emperor's orders.' Explain why this is wrong, describing where real political power actually sat in the shogunate system."
+      "prompt": "A classmate says the shogun was just a messenger who did whatever the emperor told him. Explain what's actually true about where power sat in the shogunate system, and why your classmate's claim is wrong."
     }
   ]
 }
