@@ -1,15 +1,15 @@
 {
   "student": "y9",
-  "date": "2026-12-11",
-  "day": "FRI",
-  "tag": "R20.5 · BATTLEGROUND",
-  "title": "DailyXP · FRI 2026-12-11",
+  "date": "2026-12-16",
+  "day": "WED",
+  "tag": "R21.3",
+  "title": "DailyXP · WED 2026-12-16",
   "questions": [
     {
       "id": "S1",
       "phase": "speed",
-      "subject": "Food Technology",
-      "prompt": "Choosing food only based on price",
+      "subject": "Science",
+      "prompt": "Burning wood in an open dish loses mass to the air",
       "block": {
         "label": "Swipe Sort",
         "hue": "#39A7DE",
@@ -21,14 +21,14 @@
       "left": "True",
       "right": "False",
       "answer": "False",
-      "why": "Food selection is shaped by many factors — price, culture, religion, taste, and more — not price alone.",
+      "why": "Mass only seems to disappear because a gas escapes into the air unmeasured — no mass is actually lost; it's conserved.",
       "fresh": false
     },
     {
       "id": "S2",
       "phase": "speed",
-      "subject": "Food Technology",
-      "prompt": "Protein's only job is giving energy",
+      "subject": "History",
+      "prompt": "The Nanjing Massacre happened purely because soldiers lost control, with no military strategy involved",
       "block": {
         "label": "Swipe Sort",
         "hue": "#39A7DE",
@@ -40,14 +40,232 @@
       "left": "True",
       "right": "False",
       "answer": "False",
-      "why": "Protein's main role is building and repairing body tissue, not quick energy — carbohydrates are the body's main quick-energy source.",
+      "why": "There was military reasoning behind it: Japan's army wanted fast, total submission from China, using terror as a deliberate tactic.",
+      "fresh": false
+    },
+    {
+      "id": "S3",
+      "phase": "speed",
+      "subject": "Food Technology",
+      "prompt": "Religion can influence which foods a person eats",
+      "block": {
+        "label": "Swipe Sort",
+        "hue": "#39A7DE",
+        "icon": "⇆",
+        "sub": "Flick each card up into its bucket",
+        "cta": "Start swiping →"
+      },
+      "type": "swipe",
+      "left": "True",
+      "right": "False",
+      "answer": "True",
+      "why": "Religious beliefs often set rules about which foods can or cannot be eaten, so religion is a real factor in food selection.",
+      "fresh": false
+    },
+    {
+      "id": "S4",
+      "phase": "speed",
+      "subject": "Food Technology",
+      "prompt": "Food helps protect the body against illness",
+      "block": {
+        "label": "Swipe Sort",
+        "hue": "#39A7DE",
+        "icon": "⇆",
+        "sub": "Flick each card up into its bucket",
+        "cta": "Start swiping →"
+      },
+      "type": "swipe",
+      "left": "True",
+      "right": "False",
+      "answer": "True",
+      "why": "Certain nutrients, like vitamins and minerals, support the immune system and help the body resist infection — food isn't just fuel.",
+      "fresh": false
+    },
+    {
+      "id": "S5",
+      "phase": "speed",
+      "subject": "Food Technology",
+      "prompt": "Why does a balanced diet need foods from several food groups?",
+      "block": {
+        "label": "Quick Recall",
+        "hue": "#16E08C",
+        "icon": "●",
+        "sub": "Four options, one answer — keep it fast",
+        "cta": "Keep going →"
+      },
+      "answer": "Each group gives different nutrients",
+      "why": "No single food group supplies everything the body needs, so a balanced diet mixes groups to cover energy, growth, and repair.",
+      "options": [
+        "Each group gives different nutrients",
+        "It makes meals look more colourful",
+        "It keeps grocery bills lower",
+        "It makes cooking faster"
+      ],
+      "fresh": false
+    },
+    {
+      "id": "S6",
+      "phase": "speed",
+      "subject": "Commerce",
+      "prompt": "In a promo video project, what task does filming the raw footage belong to?",
+      "block": {
+        "label": "Quick Recall",
+        "hue": "#16E08C",
+        "icon": "●",
+        "sub": "Four options, one answer — keep it fast",
+        "cta": "Keep going →"
+      },
+      "answer": "Content creation",
+      "why": "Filming raw footage is part of content creation, the stage where the actual video material gets made.",
+      "options": [
+        "Content creation",
+        "Market research",
+        "Online testing",
+        "Budget planning"
+      ],
+      "fresh": false
+    },
+    {
+      "id": "S7",
+      "phase": "speed",
+      "subject": "English",
+      "prompt": "Which literary movement is Oscar Wilde associated with?",
+      "block": {
+        "label": "Quick Recall",
+        "hue": "#16E08C",
+        "icon": "●",
+        "sub": "Four options, one answer — keep it fast",
+        "cta": "Keep going →"
+      },
+      "answer": "Aestheticism",
+      "why": "Wilde championed Aestheticism, the 'art for art's sake' movement, valuing beauty over moral or social messages in art.",
+      "options": [
+        "Aestheticism",
+        "Romanticism",
+        "Realism",
+        "Modernism"
+      ],
+      "fresh": false
+    },
+    {
+      "id": "S8",
+      "phase": "speed",
+      "subject": "English",
+      "prompt": "What term describes a satirical character based on a real public figure?",
+      "block": {
+        "label": "Quick Recall",
+        "hue": "#16E08C",
+        "icon": "●",
+        "sub": "Four options, one answer — keep it fast",
+        "cta": "Keep going →"
+      },
+      "answer": "Caricature",
+      "why": "A caricature exaggerates a real person's traits to mock or criticise them, a common satirical device.",
+      "options": [
+        "Caricature",
+        "Protagonist",
+        "Narrator",
+        "Antagonist"
+      ],
+      "fresh": true
+    },
+    {
+      "id": "S9",
+      "phase": "speed",
+      "subject": "Maths",
+      "prompt": "A triangle has a base of 16 cm and a height of 7 cm. Work through it calmly: what is its area?",
+      "block": {
+        "label": "Quick Recall",
+        "hue": "#16E08C",
+        "icon": "●",
+        "sub": "Four options, one answer — keep it fast",
+        "cta": "Keep going →"
+      },
+      "answer": "56 cm²",
+      "why": "Area = ½ × base × height = ½ × 16 × 7 = 56 cm². Slowing down to halve avoids the rushed doubling mistake.",
+      "options": [
+        "56 cm²",
+        "112 cm²",
+        "23 cm²",
+        "46 cm²"
+      ],
+      "fresh": false,
+      "repair": true
+    },
+    {
+      "id": "S10",
+      "phase": "speed",
+      "subject": "Maths",
+      "prompt": "A closed cylinder has radius 4 cm and height 9 cm. What is its total surface area? (use π ≈ 3.14)",
+      "block": {
+        "label": "Scrub It",
+        "hue": "#B18CFF",
+        "icon": "⌫",
+        "sub": "Rub out the wrong answers with your finger",
+        "cta": "Start scrubbing →"
+      },
+      "answer": "326.6 cm²",
+      "why": "Total surface area = 2πr² + 2πrh = 2(3.14)(16) + 2(3.14)(4)(9) = 100.5 + 226.1 = 326.6 cm². Forgetting the two circular ends gives 226.1 cm².",
+      "options": [
+        "326.6 cm²",
+        "226.1 cm²",
+        "100.5 cm²",
+        "452.2 cm²"
+      ],
+      "mode": "scrub",
+      "fresh": false
+    },
+    {
+      "id": "S11",
+      "phase": "speed",
+      "subject": "Geography",
+      "prompt": "What was Australia's immigration policy called before the 1970s?",
+      "block": {
+        "label": "Scrub It",
+        "hue": "#B18CFF",
+        "icon": "⌫",
+        "sub": "Rub out the wrong answers with your finger",
+        "cta": "Start scrubbing →"
+      },
+      "answer": "White Australia Policy",
+      "why": "Before the 1970s, Australia's immigration policy favoured white European migrants and restricted others; this was the White Australia Policy.",
+      "options": [
+        "White Australia Policy",
+        "Populate or Perish",
+        "Multicultural Policy",
+        "Assisted Passage Scheme"
+      ],
+      "mode": "scrub",
+      "fresh": false
+    },
+    {
+      "id": "S12",
+      "phase": "speed",
+      "subject": "History",
+      "prompt": "In which city did Hitler's 1923 Putsch take place?",
+      "block": {
+        "label": "Scrub It",
+        "hue": "#B18CFF",
+        "icon": "⌫",
+        "sub": "Rub out the wrong answers with your finger",
+        "cta": "Start scrubbing →"
+      },
+      "answer": "Munich",
+      "why": "The Beer Hall Putsch began in Munich in 1923, not Berlin where the Weimar government actually sat.",
+      "options": [
+        "Munich",
+        "Berlin",
+        "Nuremberg",
+        "Hamburg"
+      ],
+      "mode": "scrub",
       "fresh": false
     },
     {
       "id": "T1",
       "phase": "steady",
       "subject": "Maths",
-      "prompt": "A triangle has a base of 19 cm and a height of 7 cm. Slow down and work through it step by step: what is its area?",
+      "prompt": "A triangle has a base of 19 cm and a height of 9 cm. Slow down and work through it step by step: what is its area?",
       "block": {
         "label": "Numeric",
         "hue": "#14C7C7",
@@ -56,38 +274,34 @@
         "cta": "Start →"
       },
       "type": "numeric",
-      "answer": 66.5,
-      "calc": true,
+      "answer": 85.5,
+      "calc": false,
       "pre": "",
       "post": " cm²",
-      "why": "Area = ½ × base × height = ½ × 19 × 7 = 66.5 cm². Say the ½ out loud before multiplying so you don't rush past it.",
+      "why": "Area = ½ × base × height = ½ × 19 × 9 = 85.5 cm². Say the ½ step out loud before multiplying to stop the rushing mistake.",
       "fresh": false
     },
     {
       "id": "T2",
       "phase": "steady",
-      "subject": "Science",
-      "prompt": "In a sealed container, 38g of reactants react completely. What is the mass of the products?",
-      "block": {
-        "label": "Short Answer",
-        "hue": "#E0559B",
-        "icon": "✎",
-        "sub": "Type it — spelling never counts",
-        "cta": "Start →"
-      },
-      "type": "text",
-      "accept": [
-        "38g",
-        "38"
+      "subject": "English",
+      "prompt": "From a while back — in Lord of the Flies, why does Ralph's signal fire matter so much to him?",
+      "answer": "It is their only hope of rescue",
+      "why": "Ralph insists on keeping the fire burning because it is their one real chance of being spotted and rescued by a passing ship — letting it go out shows the group choosing hunting over survival.",
+      "options": [
+        "It is their only hope of rescue",
+        "It keeps the boys warm at night",
+        "It scares the beast away",
+        "It cooks the hunted meat"
       ],
-      "why": "Mass is conserved in a closed system — nothing can enter or escape, so the products weigh exactly what the reactants did.",
-      "fresh": false
+      "fresh": false,
+      "throwback": true
     },
     {
       "id": "T3",
       "phase": "steady",
       "subject": "Science",
-      "prompt": "What do scientists call it when two substances react and form a brand new substance?",
+      "prompt": "A chemical reaction happens in an open dish and releases a gas. Has any mass actually been lost from the universe?",
       "block": {
         "label": "Short Answer",
         "hue": "#E0559B",
@@ -97,82 +311,66 @@
       },
       "type": "text",
       "accept": [
-        "chemical change",
-        "chemical reaction"
+        "no",
+        "no mass is lost"
       ],
-      "why": "A chemical change happens when substances react to form new products with different properties — unlike a physical change, where no new substance is made.",
+      "why": "No mass is truly lost — the gas escaped into the air, so it just isn't being weighed anymore, but total mass is still conserved.",
       "fresh": false
     },
     {
       "id": "T4",
       "phase": "steady",
-      "subject": "PDHPE",
-      "prompt": "What does it mean when a 'limited time only' label is put on a snack?",
-      "answer": "It creates urgency to buy now",
-      "why": "A 'limited time only' label is a marketing technique that creates urgency, pushing shoppers to buy quickly rather than reflecting the snack's health value or ingredients.",
-      "options": [
-        "It creates urgency to buy now",
-        "It shows the snack is healthier",
-        "It lists the ingredients used",
-        "It shows the expiry date"
+      "subject": "Science",
+      "prompt": "What word describes a reaction that gives off heat and feels warm?",
+      "block": {
+        "label": "Short Answer",
+        "hue": "#E0559B",
+        "icon": "✎",
+        "sub": "Type it — spelling never counts",
+        "cta": "Start →"
+      },
+      "type": "text",
+      "accept": [
+        "exothermic"
       ],
+      "why": "An exothermic reaction releases heat into its surroundings, making it feel warm.",
       "fresh": false
     },
     {
       "id": "T5",
       "phase": "steady",
       "subject": "PDHPE",
-      "prompt": "On a nutrition label, which column lets you fairly compare different brands?",
-      "answer": "Per 100g",
-      "why": "'Per 100g' uses a fixed amount for every product, so you can compare brands fairly even if their serving sizes differ.",
+      "prompt": "Why do snack ads often show teenagers laughing together at a party?",
+      "answer": "It links the snack to fun and belonging",
+      "why": "Showing happy friends enjoying a snack creates an emotional link between the product and fitting in, even though the scene says nothing about the snack's actual health value.",
       "options": [
-        "Per 100g",
-        "Per serving",
-        "Daily intake %",
-        "Ingredients list"
+        "It links the snack to fun and belonging",
+        "It proves the snack has fewer calories",
+        "It confirms the snack is fresher",
+        "It shows the snack is cheaper"
       ],
       "fresh": false
     },
     {
       "id": "T6",
       "phase": "steady",
-      "subject": "Science",
-      "prompt": "What do we call two substances reacting to form a new substance with different properties?",
-      "block": {
-        "label": "Short Answer",
-        "hue": "#E0559B",
-        "icon": "✎",
-        "sub": "Type it — spelling never counts",
-        "cta": "Start →"
-      },
-      "type": "text",
-      "accept": [
-        "chemical reaction",
-        "a chemical reaction"
-      ],
-      "why": "When substances react and form something new with different properties, this is called a chemical reaction, not just a mixture.",
-      "fresh": false
-    },
-    {
-      "id": "T7",
-      "phase": "steady",
       "subject": "PDHPE",
-      "prompt": "Why is water usually the best drink to have with a meal?",
-      "answer": "It hydrates without added sugar",
-      "why": "Water hydrates the body without adding the extra sugar and kilojoules found in soft drinks and juices, making it the healthiest everyday choice with meals.",
+      "prompt": "On a nutrition label, what does the fibre content mainly help with?",
+      "answer": "Digestion",
+      "why": "Fibre keeps the digestive system working well and helps prevent constipation, not give quick energy or build muscle.",
       "options": [
-        "It hydrates without added sugar",
-        "It adds extra vitamins",
-        "It speeds up digestion",
-        "It replaces the need for food"
+        "Digestion",
+        "Energy bursts",
+        "Muscle repair",
+        "Oxygen transport"
       ],
       "fresh": false
     },
     {
       "id": "TB1",
       "phase": "teach",
-      "subject": "Food Technology",
-      "prompt": "A friend says 'food selection' just means choosing what's cheapest at the shop. Explain what they're missing, and name two other real factors that actually shape what people eat."
+      "subject": "PDHPE",
+      "prompt": "A teenager sees an ad where a popular streamer eats a sugary snack while gaming. Explain how this ad could shape the teenager's food choice, even though the snack isn't a healthy option."
     }
   ]
 }
