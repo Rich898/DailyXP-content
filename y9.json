@@ -1,15 +1,15 @@
 {
   "student": "y9",
-  "date": "2026-12-18",
-  "day": "FRI",
-  "tag": "R21.5 · BATTLEGROUND",
-  "title": "DailyXP · FRI 2026-12-18",
+  "date": "2026-12-22",
+  "day": "TUE",
+  "tag": "R22.2",
+  "title": "DailyXP · TUE 2026-12-22",
   "questions": [
     {
       "id": "S1",
       "phase": "speed",
-      "subject": "Food Technology",
-      "prompt": "Choosing cereal because it's the cheapest option",
+      "subject": "Science",
+      "prompt": "Burning paper in a sealed jar: total mass changes",
       "block": {
         "label": "Swipe Sort",
         "hue": "#39A7DE",
@@ -18,17 +18,17 @@
         "cta": "Start swiping →"
       },
       "type": "swipe",
-      "left": "Food Selection Factor",
-      "right": "Not a Factor",
-      "answer": "Food Selection Factor",
-      "why": "Cost is a real factor that shapes food selection — food selection covers all the reasons behind what we eat, not just what ends up in the trolley.",
+      "left": "True",
+      "right": "False",
+      "answer": "False",
+      "why": "In a sealed container no matter can escape, so the total mass of products equals the total mass of reactants — mass is conserved.",
       "fresh": false
     },
     {
       "id": "S2",
       "phase": "speed",
-      "subject": "Food Technology",
-      "prompt": "Food repairing damaged skin after a cut",
+      "subject": "History",
+      "prompt": "The Nanjing Massacre had military strategy behind it, not just random cruelty",
       "block": {
         "label": "Swipe Sort",
         "hue": "#39A7DE",
@@ -37,17 +37,235 @@
         "cta": "Start swiping →"
       },
       "type": "swipe",
-      "left": "Function of Food",
-      "right": "Not a Function",
-      "answer": "Function of Food",
-      "why": "Food supplies materials the body uses to grow and repair itself, including healing damaged tissue — not just energy.",
+      "left": "True",
+      "right": "False",
+      "answer": "True",
+      "why": "Japan's army wanted to crush Chinese resistance quickly and totally, and used terror as a deliberate tactic — it wasn't only individual soldiers losing control.",
+      "fresh": false
+    },
+    {
+      "id": "S3",
+      "phase": "speed",
+      "subject": "Food Technology",
+      "prompt": "Budget can affect which foods a person selects",
+      "block": {
+        "label": "Swipe Sort",
+        "hue": "#39A7DE",
+        "icon": "⇆",
+        "sub": "Flick each card up into its bucket",
+        "cta": "Start swiping →"
+      },
+      "type": "swipe",
+      "left": "True",
+      "right": "False",
+      "answer": "True",
+      "why": "How much money someone has to spend often limits or shapes which foods they can choose, making budget a real factor in food selection.",
+      "fresh": false
+    },
+    {
+      "id": "S4",
+      "phase": "speed",
+      "subject": "Food Technology",
+      "prompt": "Food can only help the body grow, never protect it from illness",
+      "block": {
+        "label": "Swipe Sort",
+        "hue": "#39A7DE",
+        "icon": "⇆",
+        "sub": "Flick each card up into its bucket",
+        "cta": "Start swiping →"
+      },
+      "type": "swipe",
+      "left": "True",
+      "right": "False",
+      "answer": "False",
+      "why": "Food does more than build the body — nutrients like vitamins and minerals also help protect against illness, alongside growth and energy.",
+      "fresh": false
+    },
+    {
+      "id": "S5",
+      "phase": "speed",
+      "subject": "Food Technology",
+      "prompt": "Which nutrient should take up the smallest part of a balanced diet?",
+      "block": {
+        "label": "Quick Recall",
+        "hue": "#16E08C",
+        "icon": "●",
+        "sub": "Four options, one answer — keep it fast",
+        "cta": "Keep going →"
+      },
+      "answer": "Fats",
+      "why": "A balanced diet needs only small amounts of fats compared to the larger amounts of carbohydrates, proteins and vegetables recommended.",
+      "options": [
+        "Fats",
+        "Carbohydrates",
+        "Proteins",
+        "Vegetables"
+      ],
+      "fresh": false
+    },
+    {
+      "id": "S6",
+      "phase": "speed",
+      "subject": "Commerce",
+      "prompt": "In a promo video project, which task is NOT part of content creation?",
+      "block": {
+        "label": "Quick Recall",
+        "hue": "#16E08C",
+        "icon": "●",
+        "sub": "Four options, one answer — keep it fast",
+        "cta": "Keep going →"
+      },
+      "answer": "Testing online reach",
+      "why": "Content creation means making the video itself — scripting, filming, editing — while testing performance online happens after the content is made.",
+      "options": [
+        "Testing online reach",
+        "Writing the script",
+        "Filming the footage",
+        "Editing the final cut"
+      ],
+      "fresh": false
+    },
+    {
+      "id": "S7",
+      "phase": "speed",
+      "subject": "English",
+      "prompt": "At which London prison did Oscar Wilde write 'De Profundis'?",
+      "block": {
+        "label": "Quick Recall",
+        "hue": "#16E08C",
+        "icon": "●",
+        "sub": "Four options, one answer — keep it fast",
+        "cta": "Keep going →"
+      },
+      "answer": "Reading Gaol",
+      "why": "Wilde wrote 'De Profundis' while imprisoned at Reading Gaol, where he served most of his 1895 sentence.",
+      "options": [
+        "Reading Gaol",
+        "Pentonville Prison",
+        "Wandsworth Prison",
+        "Wormwood Scrubs"
+      ],
+      "fresh": false
+    },
+    {
+      "id": "S8",
+      "phase": "speed",
+      "subject": "English",
+      "prompt": "What is the term for a satirical character based on a real public figure?",
+      "block": {
+        "label": "Quick Recall",
+        "hue": "#16E08C",
+        "icon": "●",
+        "sub": "Four options, one answer — keep it fast",
+        "cta": "Keep going →"
+      },
+      "answer": "Caricature",
+      "why": "A caricature exaggerates traits of a real public figure within a satire, making them recognisable and ridiculous at once.",
+      "options": [
+        "Caricature",
+        "Protagonist",
+        "Narrator",
+        "Antagonist"
+      ],
+      "fresh": true
+    },
+    {
+      "id": "S9",
+      "phase": "speed",
+      "subject": "Maths",
+      "prompt": "A triangle has a base of 12 cm and a height of 8 cm. Slow down and work through it step by step: what is its area?",
+      "block": {
+        "label": "Quick Recall",
+        "hue": "#16E08C",
+        "icon": "●",
+        "sub": "Four options, one answer — keep it fast",
+        "cta": "Keep going →"
+      },
+      "answer": "48 cm²",
+      "why": "Area = ½ × base × height = ½ × 12 × 8 = 48 cm². Halving matters — 96 cm² forgets the ½ step.",
+      "options": [
+        "48 cm²",
+        "96 cm²",
+        "60 cm²",
+        "40 cm²"
+      ],
+      "fresh": false,
+      "repair": true
+    },
+    {
+      "id": "S10",
+      "phase": "speed",
+      "subject": "Maths",
+      "prompt": "A cylinder has radius 5 cm and height 10 cm. Which formula finds its curved surface area?",
+      "block": {
+        "label": "Scrub It",
+        "hue": "#B18CFF",
+        "icon": "⌫",
+        "sub": "Rub out the wrong answers with your finger",
+        "cta": "Start scrubbing →"
+      },
+      "answer": "2πrh",
+      "why": "Curved surface area is 2πrh — the circumference (2πr) times the height. πr² finds a circle's area, not the curved surface.",
+      "options": [
+        "2πrh",
+        "πr²h",
+        "2πr²",
+        "πr² + πr²"
+      ],
+      "mode": "scrub",
+      "fresh": false
+    },
+    {
+      "id": "S11",
+      "phase": "speed",
+      "subject": "Geography",
+      "prompt": "What did Australia's post-WWII slogan 'Populate or Perish' mainly urge?",
+      "block": {
+        "label": "Scrub It",
+        "hue": "#B18CFF",
+        "icon": "⌫",
+        "sub": "Rub out the wrong answers with your finger",
+        "cta": "Start scrubbing →"
+      },
+      "answer": "Mass immigration growth",
+      "why": "'Populate or Perish' urged Australia to grow its population fast through mass immigration, fearing it was too small and vulnerable otherwise.",
+      "options": [
+        "Mass immigration growth",
+        "Stricter border controls",
+        "Return to British ties",
+        "Reduced industrial output"
+      ],
+      "mode": "scrub",
+      "fresh": false
+    },
+    {
+      "id": "S12",
+      "phase": "speed",
+      "subject": "History",
+      "prompt": "Which building did Hitler's 1923 Munich march set out from?",
+      "block": {
+        "label": "Scrub It",
+        "hue": "#B18CFF",
+        "icon": "⌫",
+        "sub": "Rub out the wrong answers with your finger",
+        "cta": "Start scrubbing →"
+      },
+      "answer": "A beer hall",
+      "why": "The putsch began at a Munich beer hall where Hitler interrupted a political meeting and declared a national revolution.",
+      "options": [
+        "A beer hall",
+        "A courthouse",
+        "A railway station",
+        "A cathedral"
+      ],
+      "mode": "scrub",
       "fresh": false
     },
     {
       "id": "T1",
       "phase": "steady",
       "subject": "Maths",
-      "prompt": "A triangle has a base of 12 cm and a height of 7 cm. Work through it calmly: what is its area?",
+      "prompt": "A triangle has a base of 14 cm and a height of 7 cm. Work through it calmly: what is its area?",
       "block": {
         "label": "Numeric",
         "hue": "#14C7C7",
@@ -56,94 +274,34 @@
         "cta": "Start →"
       },
       "type": "numeric",
-      "answer": 42,
+      "answer": 49,
       "calc": false,
       "pre": "",
       "post": " cm²",
-      "why": "Area = ½ × base × height = ½ × 12 × 7 = 42 cm². Say the ½ out loud before multiplying so you don't rush straight to base × height.",
+      "why": "Area = ½ × base × height = ½ × 14 × 7 = 49 cm². Say the formula before multiplying to avoid rushing past the halving step.",
       "fresh": false
     },
     {
       "id": "T2",
       "phase": "steady",
-      "subject": "Science",
-      "prompt": "In a sealed, closed container, a reaction happens. How does the total mass after compare to before?",
-      "block": {
-        "label": "Short Answer",
-        "hue": "#E0559B",
-        "icon": "✎",
-        "sub": "Type it — spelling never counts",
-        "cta": "Start →"
-      },
-      "type": "text",
-      "accept": [
-        "the same",
-        "equal",
-        "unchanged",
-        "stays the same"
+      "subject": "English",
+      "prompt": "From a while back — in Lord of the Flies, whose glasses are used to light the fire?",
+      "answer": "Piggy's",
+      "why": "Piggy's glasses are used as a burning glass to light the signal fire, showing how the group relies on him despite mocking him.",
+      "options": [
+        "Piggy's",
+        "Ralph's",
+        "Jack's",
+        "Simon's"
       ],
-      "why": "Mass is conserved — in a closed system nothing can escape, so the total mass before equals the total mass after, even though new substances form.",
-      "fresh": false
+      "fresh": false,
+      "throwback": true
     },
     {
       "id": "T3",
       "phase": "steady",
       "subject": "Science",
-      "prompt": "Name one visible sign that tells you a chemical reaction has happened.",
-      "block": {
-        "label": "Short Answer",
-        "hue": "#E0559B",
-        "icon": "✎",
-        "sub": "Type it — spelling never counts",
-        "cta": "Start →"
-      },
-      "type": "text",
-      "accept": [
-        "colour change",
-        "gas bubbles",
-        "precipitate",
-        "temperature change",
-        "fizzing",
-        "light given off"
-      ],
-      "why": "Signs like a colour change, bubbles of gas, a new solid (precipitate) forming, or a temperature change all show a new substance has been made.",
-      "fresh": false
-    },
-    {
-      "id": "T4",
-      "phase": "steady",
-      "subject": "PDHPE",
-      "prompt": "A soft drink pays a famous singer to hold their can at a concert. What is this marketing technique mainly trying to do?",
-      "answer": "Link the drink to being cool",
-      "why": "Celebrity endorsements work by linking a product to someone admired, making it feel cool or desirable rather than actually informing buyers about its nutrition.",
-      "options": [
-        "Link the drink to being cool",
-        "Lower the drink's price",
-        "List the drink's ingredients",
-        "Show the drink's nutrition facts"
-      ],
-      "fresh": false
-    },
-    {
-      "id": "T5",
-      "phase": "steady",
-      "subject": "PDHPE",
-      "prompt": "On a nutrition label, which column lets you fairly compare two different brands of the same food?",
-      "answer": "Per 100g",
-      "why": "'Per 100g' uses a fixed amount for every product, so it lets you compare brands fairly — 'per serving' changes depending on each brand's own serving size.",
-      "options": [
-        "Per 100g",
-        "Per serving",
-        "% daily intake",
-        "Energy value"
-      ],
-      "fresh": false
-    },
-    {
-      "id": "T6",
-      "phase": "steady",
-      "subject": "Science",
-      "prompt": "What word describes the starting substances in a chemical reaction, before they react?",
+      "prompt": "In a word equation for a reaction, what do we call the starting substances?",
       "block": {
         "label": "Short Answer",
         "hue": "#E0559B",
@@ -156,29 +314,65 @@
         "reactants",
         "reactant"
       ],
-      "why": "The reactants are the substances present before a reaction starts; they turn into new substances called products.",
+      "why": "Reactants are the starting substances that react together and change into new products, with mass conserved throughout.",
       "fresh": false
     },
     {
-      "id": "T7",
+      "id": "T4",
+      "phase": "steady",
+      "subject": "Science",
+      "prompt": "What is it called when bubbles of gas appear during a chemical reaction?",
+      "block": {
+        "label": "Short Answer",
+        "hue": "#E0559B",
+        "icon": "✎",
+        "sub": "Type it — spelling never counts",
+        "cta": "Start →"
+      },
+      "type": "text",
+      "accept": [
+        "fizzing",
+        "effervescence",
+        "bubbling"
+      ],
+      "why": "Fizzing or bubbling shows that a gas is being produced, which is one of the visible signs a chemical reaction is taking place.",
+      "fresh": false
+    },
+    {
+      "id": "T5",
       "phase": "steady",
       "subject": "PDHPE",
-      "prompt": "Which nutrient group should take up the smallest part of a healthy plate?",
-      "answer": "Fats and oils",
-      "why": "The eatwell plate shows fats and oils should only be a small part of what we eat, while vegetables, grains, and fruit should make up most of a healthy plate.",
+      "prompt": "What does a 'limited time only' label on a snack encourage shoppers to do?",
+      "answer": "Buy it quickly",
+      "why": "A 'limited time only' label creates urgency, pushing shoppers to buy fast without stopping to think about whether the food is actually a healthy choice.",
       "options": [
-        "Fats and oils",
-        "Vegetables",
-        "Grains and cereals",
-        "Fruit"
+        "Buy it quickly",
+        "Check the nutrition facts",
+        "Compare it to rivals",
+        "Wait for a sale"
+      ],
+      "fresh": false
+    },
+    {
+      "id": "T6",
+      "phase": "steady",
+      "subject": "PDHPE",
+      "prompt": "On a nutrition label, which nutrient is often linked to tooth decay?",
+      "answer": "Sugar",
+      "why": "Sugar feeds bacteria in the mouth that produce acid, which wears away tooth enamel and causes decay.",
+      "options": [
+        "Sugar",
+        "Fibre",
+        "Protein",
+        "Iron"
       ],
       "fresh": false
     },
     {
       "id": "TB1",
       "phase": "teach",
-      "subject": "Food Technology",
-      "prompt": "A friend says 'food selection' just means choosing what's cheapest at the shop. Explain what they're missing, and name two other real factors that actually shape what people eat."
+      "subject": "PDHPE",
+      "prompt": "A teenager sees an ad where a popular athlete drinks a sugary energy drink after winning a race. Explain how this ad could influence the teenager's food choice, even though the drink isn't a healthy option."
     }
   ]
 }
