@@ -1,15 +1,15 @@
 {
   "student": "y9",
-  "date": "2026-12-22",
-  "day": "TUE",
-  "tag": "R22.2",
-  "title": "DailyXP · TUE 2026-12-22",
+  "date": "2026-12-23",
+  "day": "WED",
+  "tag": "R22.3",
+  "title": "DailyXP · WED 2026-12-23",
   "questions": [
     {
       "id": "S1",
       "phase": "speed",
       "subject": "Science",
-      "prompt": "Burning paper in a sealed jar: total mass changes",
+      "prompt": "A reaction in a sealed flask: total mass stays the same",
       "block": {
         "label": "Swipe Sort",
         "hue": "#39A7DE",
@@ -20,15 +20,15 @@
       "type": "swipe",
       "left": "True",
       "right": "False",
-      "answer": "False",
-      "why": "In a sealed container no matter can escape, so the total mass of products equals the total mass of reactants — mass is conserved.",
+      "answer": "True",
+      "why": "In a closed system no matter can enter or leave, so the total mass of reactants equals the total mass of products — mass is conserved.",
       "fresh": false
     },
     {
       "id": "S2",
       "phase": "speed",
       "subject": "History",
-      "prompt": "The Nanjing Massacre had military strategy behind it, not just random cruelty",
+      "prompt": "Japan's assault on Nanjing in 1937 had a military strategy behind it",
       "block": {
         "label": "Swipe Sort",
         "hue": "#39A7DE",
@@ -40,33 +40,14 @@
       "left": "True",
       "right": "False",
       "answer": "True",
-      "why": "Japan's army wanted to crush Chinese resistance quickly and totally, and used terror as a deliberate tactic — it wasn't only individual soldiers losing control.",
+      "why": "The massacre wasn't just random cruelty — Japanese commanders aimed to crush Chinese resistance quickly and force a fast surrender.",
       "fresh": false
     },
     {
       "id": "S3",
       "phase": "speed",
       "subject": "Food Technology",
-      "prompt": "Budget can affect which foods a person selects",
-      "block": {
-        "label": "Swipe Sort",
-        "hue": "#39A7DE",
-        "icon": "⇆",
-        "sub": "Flick each card up into its bucket",
-        "cta": "Start swiping →"
-      },
-      "type": "swipe",
-      "left": "True",
-      "right": "False",
-      "answer": "True",
-      "why": "How much money someone has to spend often limits or shapes which foods they can choose, making budget a real factor in food selection.",
-      "fresh": false
-    },
-    {
-      "id": "S4",
-      "phase": "speed",
-      "subject": "Food Technology",
-      "prompt": "Food can only help the body grow, never protect it from illness",
+      "prompt": "A person's religion can never affect what they eat",
       "block": {
         "label": "Swipe Sort",
         "hue": "#39A7DE",
@@ -78,14 +59,33 @@
       "left": "True",
       "right": "False",
       "answer": "False",
-      "why": "Food does more than build the body — nutrients like vitamins and minerals also help protect against illness, alongside growth and energy.",
+      "why": "Religion often sets rules about which foods are allowed or forbidden, so it can strongly affect food choices.",
+      "fresh": false
+    },
+    {
+      "id": "S4",
+      "phase": "speed",
+      "subject": "Food Technology",
+      "prompt": "Food provides materials for growth and repair",
+      "block": {
+        "label": "Swipe Sort",
+        "hue": "#39A7DE",
+        "icon": "⇆",
+        "sub": "Flick each card up into its bucket",
+        "cta": "Start swiping →"
+      },
+      "type": "swipe",
+      "left": "True",
+      "right": "False",
+      "answer": "True",
+      "why": "Protein and other nutrients give the body the building blocks it needs to grow new cells and repair damaged tissue, not just energy.",
       "fresh": false
     },
     {
       "id": "S5",
       "phase": "speed",
       "subject": "Food Technology",
-      "prompt": "Which nutrient should take up the smallest part of a balanced diet?",
+      "prompt": "What is one key benefit of eating a balanced diet?",
       "block": {
         "label": "Quick Recall",
         "hue": "#16E08C",
@@ -93,13 +93,13 @@
         "sub": "Four options, one answer — keep it fast",
         "cta": "Keep going →"
       },
-      "answer": "Fats",
-      "why": "A balanced diet needs only small amounts of fats compared to the larger amounts of carbohydrates, proteins and vegetables recommended.",
+      "answer": "Supports growth and repair",
+      "why": "A balanced diet gives the body the nutrients it needs for growth, repair, and energy — it isn't a magic cure that guarantees perfect health or removes basic needs like sleep.",
       "options": [
-        "Fats",
-        "Carbohydrates",
-        "Proteins",
-        "Vegetables"
+        "Supports growth and repair",
+        "Guarantees perfect eyesight",
+        "Removes need for sleep",
+        "Prevents all future illness"
       ],
       "fresh": false
     },
@@ -107,7 +107,7 @@
       "id": "S6",
       "phase": "speed",
       "subject": "Commerce",
-      "prompt": "In a promo video project, which task is NOT part of content creation?",
+      "prompt": "Writing the script for a promo video falls under which task?",
       "block": {
         "label": "Quick Recall",
         "hue": "#16E08C",
@@ -115,13 +115,13 @@
         "sub": "Four options, one answer — keep it fast",
         "cta": "Keep going →"
       },
-      "answer": "Testing online reach",
-      "why": "Content creation means making the video itself — scripting, filming, editing — while testing performance online happens after the content is made.",
+      "answer": "Content creation",
+      "why": "Scripting what will be said and shown is part of content creation, alongside filming and editing.",
       "options": [
-        "Testing online reach",
-        "Writing the script",
-        "Filming the footage",
-        "Editing the final cut"
+        "Content creation",
+        "Online testing",
+        "Market research",
+        "Budget planning"
       ],
       "fresh": false
     },
@@ -129,7 +129,7 @@
       "id": "S7",
       "phase": "speed",
       "subject": "English",
-      "prompt": "At which London prison did Oscar Wilde write 'De Profundis'?",
+      "prompt": "Which university did Oscar Wilde attend in Ireland before Oxford?",
       "block": {
         "label": "Quick Recall",
         "hue": "#16E08C",
@@ -137,13 +137,13 @@
         "sub": "Four options, one answer — keep it fast",
         "cta": "Keep going →"
       },
-      "answer": "Reading Gaol",
-      "why": "Wilde wrote 'De Profundis' while imprisoned at Reading Gaol, where he served most of his 1895 sentence.",
+      "answer": "Trinity College Dublin",
+      "why": "Wilde studied classics at Trinity College Dublin before winning a scholarship to Magdalen College, Oxford.",
       "options": [
-        "Reading Gaol",
-        "Pentonville Prison",
-        "Wandsworth Prison",
-        "Wormwood Scrubs"
+        "Trinity College Dublin",
+        "University College Cork",
+        "Queen's University Belfast",
+        "National University of Ireland"
       ],
       "fresh": false
     },
@@ -151,7 +151,7 @@
       "id": "S8",
       "phase": "speed",
       "subject": "English",
-      "prompt": "What is the term for a satirical character based on a real public figure?",
+      "prompt": "Which satirical device names a 'perfect' but terrifying society to mock real ideas?",
       "block": {
         "label": "Quick Recall",
         "hue": "#16E08C",
@@ -159,13 +159,13 @@
         "sub": "Four options, one answer — keep it fast",
         "cta": "Keep going →"
       },
-      "answer": "Caricature",
-      "why": "A caricature exaggerates traits of a real public figure within a satire, making them recognisable and ridiculous at once.",
+      "answer": "Dystopia",
+      "why": "Satirists often invent a dystopia, like in Brave New World, to exaggerate real social or political trends and show their dangers.",
       "options": [
-        "Caricature",
-        "Protagonist",
-        "Narrator",
-        "Antagonist"
+        "Dystopia",
+        "Parody",
+        "Irony",
+        "Caricature"
       ],
       "fresh": true
     },
@@ -173,7 +173,7 @@
       "id": "S9",
       "phase": "speed",
       "subject": "Maths",
-      "prompt": "A triangle has a base of 12 cm and a height of 8 cm. Slow down and work through it step by step: what is its area?",
+      "prompt": "A triangle has a base of 20 cm and a height of 12 cm. What is its area?",
       "block": {
         "label": "Quick Recall",
         "hue": "#16E08C",
@@ -181,13 +181,13 @@
         "sub": "Four options, one answer — keep it fast",
         "cta": "Keep going →"
       },
-      "answer": "48 cm²",
-      "why": "Area = ½ × base × height = ½ × 12 × 8 = 48 cm². Halving matters — 96 cm² forgets the ½ step.",
+      "answer": "120 cm²",
+      "why": "Area = ½ × base × height = ½ × 20 × 12 = 120 cm². Halve after multiplying, don't skip that step.",
       "options": [
-        "48 cm²",
-        "96 cm²",
-        "60 cm²",
-        "40 cm²"
+        "120 cm²",
+        "240 cm²",
+        "32 cm²",
+        "160 cm²"
       ],
       "fresh": false,
       "repair": true
@@ -196,7 +196,7 @@
       "id": "S10",
       "phase": "speed",
       "subject": "Maths",
-      "prompt": "A cylinder has radius 5 cm and height 10 cm. Which formula finds its curved surface area?",
+      "prompt": "Which two measurements do you need to find a cylinder's curved surface area?",
       "block": {
         "label": "Scrub It",
         "hue": "#B18CFF",
@@ -204,13 +204,13 @@
         "sub": "Rub out the wrong answers with your finger",
         "cta": "Start scrubbing →"
       },
-      "answer": "2πrh",
-      "why": "Curved surface area is 2πrh — the circumference (2πr) times the height. πr² finds a circle's area, not the curved surface.",
+      "answer": "Radius and height",
+      "why": "Curved surface area uses the formula 2πrh, so you need the radius and the height of the cylinder.",
       "options": [
-        "2πrh",
-        "πr²h",
-        "2πr²",
-        "πr² + πr²"
+        "Radius and height",
+        "Radius and diameter",
+        "Height and volume",
+        "Diameter and area"
       ],
       "mode": "scrub",
       "fresh": false
@@ -219,7 +219,7 @@
       "id": "S11",
       "phase": "speed",
       "subject": "Geography",
-      "prompt": "What did Australia's post-WWII slogan 'Populate or Perish' mainly urge?",
+      "prompt": "What group did Australia's White Australia Policy mainly favour?",
       "block": {
         "label": "Scrub It",
         "hue": "#B18CFF",
@@ -227,13 +227,13 @@
         "sub": "Rub out the wrong answers with your finger",
         "cta": "Start scrubbing →"
       },
-      "answer": "Mass immigration growth",
-      "why": "'Populate or Perish' urged Australia to grow its population fast through mass immigration, fearing it was too small and vulnerable otherwise.",
+      "answer": "White Europeans",
+      "why": "The White Australia Policy, in place until the 1970s, mainly favoured white European migrants and restricted non-European immigration.",
       "options": [
-        "Mass immigration growth",
-        "Stricter border controls",
-        "Return to British ties",
-        "Reduced industrial output"
+        "White Europeans",
+        "Skilled Asian workers",
+        "Pacific Islanders",
+        "All applicants equally"
       ],
       "mode": "scrub",
       "fresh": false
@@ -242,7 +242,7 @@
       "id": "S12",
       "phase": "speed",
       "subject": "History",
-      "prompt": "Which building did Hitler's 1923 Munich march set out from?",
+      "prompt": "In which city did the 1923 Munich Putsch take place?",
       "block": {
         "label": "Scrub It",
         "hue": "#B18CFF",
@@ -250,13 +250,13 @@
         "sub": "Rub out the wrong answers with your finger",
         "cta": "Start scrubbing →"
       },
-      "answer": "A beer hall",
-      "why": "The putsch began at a Munich beer hall where Hitler interrupted a political meeting and declared a national revolution.",
+      "answer": "Munich",
+      "why": "Hitler's failed 1923 uprising began in a Munich beer hall, which is why it's called the Munich Putsch.",
       "options": [
-        "A beer hall",
-        "A courthouse",
-        "A railway station",
-        "A cathedral"
+        "Munich",
+        "Berlin",
+        "Vienna",
+        "Hamburg"
       ],
       "mode": "scrub",
       "fresh": false
@@ -265,7 +265,7 @@
       "id": "T1",
       "phase": "steady",
       "subject": "Maths",
-      "prompt": "A triangle has a base of 14 cm and a height of 7 cm. Work through it calmly: what is its area?",
+      "prompt": "A triangle has a base of 18 cm and a height of 6 cm. Work through it calmly — what is its area?",
       "block": {
         "label": "Numeric",
         "hue": "#14C7C7",
@@ -274,25 +274,25 @@
         "cta": "Start →"
       },
       "type": "numeric",
-      "answer": 49,
+      "answer": 54,
       "calc": false,
       "pre": "",
       "post": " cm²",
-      "why": "Area = ½ × base × height = ½ × 14 × 7 = 49 cm². Say the formula before multiplying to avoid rushing past the halving step.",
+      "why": "Area = ½ × base × height = ½ × 18 × 6 = 54 cm². Say the formula in your head before multiplying to avoid rushing.",
       "fresh": false
     },
     {
       "id": "T2",
       "phase": "steady",
       "subject": "English",
-      "prompt": "From a while back — in Lord of the Flies, whose glasses are used to light the fire?",
-      "answer": "Piggy's",
-      "why": "Piggy's glasses are used as a burning glass to light the signal fire, showing how the group relies on him despite mocking him.",
+      "prompt": "From a while back — in Lord of the Flies, what does the conch losing its power show?",
+      "answer": "Civilisation breaking down",
+      "why": "As the boys grow savage, the conch's authority fades, showing that order and rules are collapsing on the island.",
       "options": [
-        "Piggy's",
-        "Ralph's",
-        "Jack's",
-        "Simon's"
+        "Civilisation breaking down",
+        "Piggy becoming chief",
+        "Ralph losing interest",
+        "The boys finding a beast"
       ],
       "fresh": false,
       "throwback": true
@@ -301,7 +301,7 @@
       "id": "T3",
       "phase": "steady",
       "subject": "Science",
-      "prompt": "In a word equation for a reaction, what do we call the starting substances?",
+      "prompt": "What law says mass can't be created or destroyed in a chemical reaction?",
       "block": {
         "label": "Short Answer",
         "hue": "#E0559B",
@@ -311,17 +311,17 @@
       },
       "type": "text",
       "accept": [
-        "reactants",
-        "reactant"
+        "conservation of mass",
+        "law of conservation of mass"
       ],
-      "why": "Reactants are the starting substances that react together and change into new products, with mass conserved throughout.",
+      "why": "The Law of Conservation of Mass states that mass stays the same overall in a chemical reaction; atoms are rearranged, not lost.",
       "fresh": false
     },
     {
       "id": "T4",
       "phase": "steady",
       "subject": "Science",
-      "prompt": "What is it called when bubbles of gas appear during a chemical reaction?",
+      "prompt": "What is it called when a chemical reaction gives off heat and feels warm?",
       "block": {
         "label": "Short Answer",
         "hue": "#E0559B",
@@ -331,25 +331,23 @@
       },
       "type": "text",
       "accept": [
-        "fizzing",
-        "effervescence",
-        "bubbling"
+        "exothermic"
       ],
-      "why": "Fizzing or bubbling shows that a gas is being produced, which is one of the visible signs a chemical reaction is taking place.",
+      "why": "An exothermic reaction releases heat energy into its surroundings, making it feel warmer.",
       "fresh": false
     },
     {
       "id": "T5",
       "phase": "steady",
       "subject": "PDHPE",
-      "prompt": "What does a 'limited time only' label on a snack encourage shoppers to do?",
-      "answer": "Buy it quickly",
-      "why": "A 'limited time only' label creates urgency, pushing shoppers to buy fast without stopping to think about whether the food is actually a healthy choice.",
+      "prompt": "Why do fast food ads often show meals shared with friends?",
+      "answer": "To link food with fun",
+      "why": "Showing meals shared with friends links the food to positive social feelings, making it more appealing regardless of its nutrition.",
       "options": [
-        "Buy it quickly",
-        "Check the nutrition facts",
-        "Compare it to rivals",
-        "Wait for a sale"
+        "To link food with fun",
+        "To show nutrition facts",
+        "To list ingredients",
+        "To show cooking steps"
       ],
       "fresh": false
     },
@@ -357,14 +355,14 @@
       "id": "T6",
       "phase": "steady",
       "subject": "PDHPE",
-      "prompt": "On a nutrition label, which nutrient is often linked to tooth decay?",
-      "answer": "Sugar",
-      "why": "Sugar feeds bacteria in the mouth that produce acid, which wears away tooth enamel and causes decay.",
+      "prompt": "On a nutrition label, which nutrient is often linked to high blood pressure?",
+      "answer": "Sodium",
+      "why": "Sodium, found in salt, is linked to high blood pressure when eaten in excess, so labels highlight it for health checks.",
       "options": [
-        "Sugar",
+        "Sodium",
         "Fibre",
         "Protein",
-        "Iron"
+        "Vitamin C"
       ],
       "fresh": false
     },
@@ -372,7 +370,7 @@
       "id": "TB1",
       "phase": "teach",
       "subject": "PDHPE",
-      "prompt": "A teenager sees an ad where a popular athlete drinks a sugary energy drink after winning a race. Explain how this ad could influence the teenager's food choice, even though the drink isn't a healthy option."
+      "prompt": "Explain how a marketing technique, like a celebrity endorsement, could lead a teenager to choose a less healthy snack even if they know a healthier option exists."
     }
   ]
 }
