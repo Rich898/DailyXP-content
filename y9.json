@@ -1,53 +1,15 @@
 {
   "student": "y9",
-  "date": "2026-12-23",
-  "day": "WED",
-  "tag": "R22.3",
-  "title": "DailyXP · WED 2026-12-23",
+  "date": "2026-12-24",
+  "day": "THU",
+  "tag": "R22.4",
+  "title": "DailyXP · THU 2026-12-24",
   "questions": [
     {
       "id": "S1",
       "phase": "speed",
       "subject": "Science",
-      "prompt": "A reaction in a sealed flask: total mass stays the same",
-      "block": {
-        "label": "Swipe Sort",
-        "hue": "#39A7DE",
-        "icon": "⇆",
-        "sub": "Flick each card up into its bucket",
-        "cta": "Start swiping →"
-      },
-      "type": "swipe",
-      "left": "True",
-      "right": "False",
-      "answer": "True",
-      "why": "In a closed system no matter can enter or leave, so the total mass of reactants equals the total mass of products — mass is conserved.",
-      "fresh": false
-    },
-    {
-      "id": "S2",
-      "phase": "speed",
-      "subject": "History",
-      "prompt": "Japan's assault on Nanjing in 1937 had a military strategy behind it",
-      "block": {
-        "label": "Swipe Sort",
-        "hue": "#39A7DE",
-        "icon": "⇆",
-        "sub": "Flick each card up into its bucket",
-        "cta": "Start swiping →"
-      },
-      "type": "swipe",
-      "left": "True",
-      "right": "False",
-      "answer": "True",
-      "why": "The massacre wasn't just random cruelty — Japanese commanders aimed to crush Chinese resistance quickly and force a fast surrender.",
-      "fresh": false
-    },
-    {
-      "id": "S3",
-      "phase": "speed",
-      "subject": "Food Technology",
-      "prompt": "A person's religion can never affect what they eat",
+      "prompt": "Burning wood in an open dish loses mass",
       "block": {
         "label": "Swipe Sort",
         "hue": "#39A7DE",
@@ -59,14 +21,14 @@
       "left": "True",
       "right": "False",
       "answer": "False",
-      "why": "Religion often sets rules about which foods are allowed or forbidden, so it can strongly affect food choices.",
+      "why": "Mass only seems to disappear because gas escapes into the air; total mass (including the gas) is always conserved.",
       "fresh": false
     },
     {
-      "id": "S4",
+      "id": "S2",
       "phase": "speed",
-      "subject": "Food Technology",
-      "prompt": "Food provides materials for growth and repair",
+      "subject": "History",
+      "prompt": "The Nanjing Massacre had military strategy behind it",
       "block": {
         "label": "Swipe Sort",
         "hue": "#39A7DE",
@@ -78,14 +40,52 @@
       "left": "True",
       "right": "False",
       "answer": "True",
-      "why": "Protein and other nutrients give the body the building blocks it needs to grow new cells and repair damaged tissue, not just energy.",
+      "why": "Japan's army wanted to crush Chinese resistance quickly and force a fast surrender, so the violence served a military goal, not just random cruelty.",
+      "fresh": false
+    },
+    {
+      "id": "S3",
+      "phase": "speed",
+      "subject": "Food Technology",
+      "prompt": "Religion never affects what a person eats",
+      "block": {
+        "label": "Swipe Sort",
+        "hue": "#39A7DE",
+        "icon": "⇆",
+        "sub": "Flick each card up into its bucket",
+        "cta": "Start swiping →"
+      },
+      "type": "swipe",
+      "left": "True",
+      "right": "False",
+      "answer": "False",
+      "why": "Religious rules often shape which foods people eat or avoid, so religion is a real factor in food selection.",
+      "fresh": false
+    },
+    {
+      "id": "S4",
+      "phase": "speed",
+      "subject": "Food Technology",
+      "prompt": "Food helps protect the body from illness",
+      "block": {
+        "label": "Swipe Sort",
+        "hue": "#39A7DE",
+        "icon": "⇆",
+        "sub": "Flick each card up into its bucket",
+        "cta": "Start swiping →"
+      },
+      "type": "swipe",
+      "left": "True",
+      "right": "False",
+      "answer": "True",
+      "why": "Vitamins and minerals in food support the immune system, so food helps protect the body from illness, not just provide energy.",
       "fresh": false
     },
     {
       "id": "S5",
       "phase": "speed",
       "subject": "Food Technology",
-      "prompt": "What is one key benefit of eating a balanced diet?",
+      "prompt": "Which nutrient group does bread and pasta mainly belong to in a balanced diet?",
       "block": {
         "label": "Quick Recall",
         "hue": "#16E08C",
@@ -93,13 +93,13 @@
         "sub": "Four options, one answer — keep it fast",
         "cta": "Keep going →"
       },
-      "answer": "Supports growth and repair",
-      "why": "A balanced diet gives the body the nutrients it needs for growth, repair, and energy — it isn't a magic cure that guarantees perfect health or removes basic needs like sleep.",
+      "answer": "Carbohydrates",
+      "why": "Bread, pasta and rice are starchy carbohydrates, which should form a large part of a balanced diet for energy.",
       "options": [
-        "Supports growth and repair",
-        "Guarantees perfect eyesight",
-        "Removes need for sleep",
-        "Prevents all future illness"
+        "Carbohydrates",
+        "Protein foods",
+        "Dairy foods",
+        "Fats and sugars"
       ],
       "fresh": false
     },
@@ -107,7 +107,7 @@
       "id": "S6",
       "phase": "speed",
       "subject": "Commerce",
-      "prompt": "Writing the script for a promo video falls under which task?",
+      "prompt": "For a promo video, choosing the music falls under which task?",
       "block": {
         "label": "Quick Recall",
         "hue": "#16E08C",
@@ -116,12 +116,12 @@
         "cta": "Keep going →"
       },
       "answer": "Content creation",
-      "why": "Scripting what will be said and shown is part of content creation, alongside filming and editing.",
+      "why": "Music, script, and filming are all part of creating the actual video content, separate from business planning tasks.",
       "options": [
         "Content creation",
-        "Online testing",
-        "Market research",
-        "Budget planning"
+        "Market analysis",
+        "Cash flow planning",
+        "SWOT analysis"
       ],
       "fresh": false
     },
@@ -129,7 +129,7 @@
       "id": "S7",
       "phase": "speed",
       "subject": "English",
-      "prompt": "Which university did Oscar Wilde attend in Ireland before Oxford?",
+      "prompt": "At which Oxford college did Oscar Wilde study?",
       "block": {
         "label": "Quick Recall",
         "hue": "#16E08C",
@@ -137,13 +137,13 @@
         "sub": "Four options, one answer — keep it fast",
         "cta": "Keep going →"
       },
-      "answer": "Trinity College Dublin",
-      "why": "Wilde studied classics at Trinity College Dublin before winning a scholarship to Magdalen College, Oxford.",
+      "answer": "Magdalen College",
+      "why": "Oscar Wilde studied Classics at Magdalen College, Oxford, after attending Trinity College Dublin.",
       "options": [
-        "Trinity College Dublin",
-        "University College Cork",
-        "Queen's University Belfast",
-        "National University of Ireland"
+        "Magdalen College",
+        "Trinity College",
+        "King's College",
+        "Balliol College"
       ],
       "fresh": false
     },
@@ -151,7 +151,7 @@
       "id": "S8",
       "phase": "speed",
       "subject": "English",
-      "prompt": "Which satirical device names a 'perfect' but terrifying society to mock real ideas?",
+      "prompt": "In satire, what do we call a made-up society shown as perfect but actually mocking real ideas?",
       "block": {
         "label": "Quick Recall",
         "hue": "#16E08C",
@@ -159,13 +159,13 @@
         "sub": "Four options, one answer — keep it fast",
         "cta": "Keep going →"
       },
-      "answer": "Dystopia",
-      "why": "Satirists often invent a dystopia, like in Brave New World, to exaggerate real social or political trends and show their dangers.",
+      "answer": "Utopia",
+      "why": "Satirists often invent a seemingly ideal society, a utopia, to expose flaws in real-world beliefs or systems.",
       "options": [
-        "Dystopia",
-        "Parody",
-        "Irony",
-        "Caricature"
+        "Utopia",
+        "Soliloquy",
+        "Elegy",
+        "Sonnet"
       ],
       "fresh": true
     },
@@ -173,7 +173,7 @@
       "id": "S9",
       "phase": "speed",
       "subject": "Maths",
-      "prompt": "A triangle has a base of 20 cm and a height of 12 cm. What is its area?",
+      "prompt": "A triangle has a base of 24 cm and a height of 9 cm. What is its area?",
       "block": {
         "label": "Quick Recall",
         "hue": "#16E08C",
@@ -181,13 +181,13 @@
         "sub": "Four options, one answer — keep it fast",
         "cta": "Keep going →"
       },
-      "answer": "120 cm²",
-      "why": "Area = ½ × base × height = ½ × 20 × 12 = 120 cm². Halve after multiplying, don't skip that step.",
+      "answer": "108 cm²",
+      "why": "Area = ½ × base × height = ½ × 24 × 9 = 108 cm². Halving is the step that's easy to skip when rushing.",
       "options": [
-        "120 cm²",
-        "240 cm²",
-        "32 cm²",
-        "160 cm²"
+        "108 cm²",
+        "216 cm²",
+        "66 cm²",
+        "33 cm²"
       ],
       "fresh": false,
       "repair": true
@@ -196,7 +196,7 @@
       "id": "S10",
       "phase": "speed",
       "subject": "Maths",
-      "prompt": "Which two measurements do you need to find a cylinder's curved surface area?",
+      "prompt": "A cuboid box is 6 cm long, 3 cm wide, and 2 cm high. What is its total surface area?",
       "block": {
         "label": "Scrub It",
         "hue": "#B18CFF",
@@ -204,13 +204,13 @@
         "sub": "Rub out the wrong answers with your finger",
         "cta": "Start scrubbing →"
       },
-      "answer": "Radius and height",
-      "why": "Curved surface area uses the formula 2πrh, so you need the radius and the height of the cylinder.",
+      "answer": "72 cm²",
+      "why": "A cuboid has three pairs of matching faces: 6×3, 6×2, and 3×2. Doubling each and adding gives 36+24+12 = 72 cm² — forgetting to double one pair, or only adding one of each, gives the wrong totals shown here.",
       "options": [
-        "Radius and height",
-        "Radius and diameter",
-        "Height and volume",
-        "Diameter and area"
+        "72 cm²",
+        "36 cm²",
+        "60 cm²",
+        "96 cm²"
       ],
       "mode": "scrub",
       "fresh": false
@@ -219,7 +219,7 @@
       "id": "S11",
       "phase": "speed",
       "subject": "Geography",
-      "prompt": "What group did Australia's White Australia Policy mainly favour?",
+      "prompt": "What is it called when a person moves permanently from one country to settle in another?",
       "block": {
         "label": "Scrub It",
         "hue": "#B18CFF",
@@ -227,13 +227,13 @@
         "sub": "Rub out the wrong answers with your finger",
         "cta": "Start scrubbing →"
       },
-      "answer": "White Europeans",
-      "why": "The White Australia Policy, in place until the 1970s, mainly favoured white European migrants and restricted non-European immigration.",
+      "answer": "Migration",
+      "why": "Migration is the permanent movement of people from one country to live in another, unlike urbanisation which happens within a country.",
       "options": [
-        "White Europeans",
-        "Skilled Asian workers",
-        "Pacific Islanders",
-        "All applicants equally"
+        "Migration",
+        "Urbanisation",
+        "Assimilation",
+        "Tourism"
       ],
       "mode": "scrub",
       "fresh": false
@@ -242,7 +242,7 @@
       "id": "S12",
       "phase": "speed",
       "subject": "History",
-      "prompt": "In which city did the 1923 Munich Putsch take place?",
+      "prompt": "Which book did Hitler write while in prison after the Munich Putsch?",
       "block": {
         "label": "Scrub It",
         "hue": "#B18CFF",
@@ -250,13 +250,13 @@
         "sub": "Rub out the wrong answers with your finger",
         "cta": "Start scrubbing →"
       },
-      "answer": "Munich",
-      "why": "Hitler's failed 1923 uprising began in a Munich beer hall, which is why it's called the Munich Putsch.",
+      "answer": "Mein Kampf",
+      "why": "While imprisoned after the failed 1923 Putsch, Hitler wrote Mein Kampf, setting out his political ideas.",
       "options": [
-        "Munich",
-        "Berlin",
-        "Vienna",
-        "Hamburg"
+        "Mein Kampf",
+        "The Third Reich",
+        "Triumph of the Will",
+        "My New Order"
       ],
       "mode": "scrub",
       "fresh": false
@@ -265,7 +265,7 @@
       "id": "T1",
       "phase": "steady",
       "subject": "Maths",
-      "prompt": "A triangle has a base of 18 cm and a height of 6 cm. Work through it calmly — what is its area?",
+      "prompt": "A triangle has a base of 18 cm and a height of 4 cm. Slow down and work through it calmly: what is its area?",
       "block": {
         "label": "Numeric",
         "hue": "#14C7C7",
@@ -274,25 +274,25 @@
         "cta": "Start →"
       },
       "type": "numeric",
-      "answer": 54,
+      "answer": 36,
       "calc": false,
       "pre": "",
       "post": " cm²",
-      "why": "Area = ½ × base × height = ½ × 18 × 6 = 54 cm². Say the formula in your head before multiplying to avoid rushing.",
+      "why": "Area = ½ × base × height = ½ × 18 × 4 = 36 cm². Say the formula before multiplying to avoid rushing past the halving step.",
       "fresh": false
     },
     {
       "id": "T2",
       "phase": "steady",
       "subject": "English",
-      "prompt": "From a while back — in Lord of the Flies, what does the conch losing its power show?",
-      "answer": "Civilisation breaking down",
-      "why": "As the boys grow savage, the conch's authority fades, showing that order and rules are collapsing on the island.",
+      "prompt": "From a while back — in Lord of the Flies, which boy is killed first: Piggy or Simon?",
+      "answer": "Simon",
+      "why": "Simon is killed first, mistaken for the beast during the boys' frenzied ritual dance; Piggy is killed later when Roger rolls the boulder onto him.",
       "options": [
-        "Civilisation breaking down",
-        "Piggy becoming chief",
-        "Ralph losing interest",
-        "The boys finding a beast"
+        "Simon",
+        "Piggy",
+        "Ralph",
+        "Jack"
       ],
       "fresh": false,
       "throwback": true
@@ -301,7 +301,7 @@
       "id": "T3",
       "phase": "steady",
       "subject": "Science",
-      "prompt": "What law says mass can't be created or destroyed in a chemical reaction?",
+      "prompt": "What is the name for the starting substances in a chemical reaction, before they react?",
       "block": {
         "label": "Short Answer",
         "hue": "#E0559B",
@@ -311,17 +311,17 @@
       },
       "type": "text",
       "accept": [
-        "conservation of mass",
-        "law of conservation of mass"
+        "reactants",
+        "reactant"
       ],
-      "why": "The Law of Conservation of Mass states that mass stays the same overall in a chemical reaction; atoms are rearranged, not lost.",
+      "why": "Reactants are the substances you begin with; they are used up to form the new products.",
       "fresh": false
     },
     {
       "id": "T4",
       "phase": "steady",
       "subject": "Science",
-      "prompt": "What is it called when a chemical reaction gives off heat and feels warm?",
+      "prompt": "What do we call it when a chemical reaction gives off heat and feels warm?",
       "block": {
         "label": "Short Answer",
         "hue": "#E0559B",
@@ -333,21 +333,21 @@
       "accept": [
         "exothermic"
       ],
-      "why": "An exothermic reaction releases heat energy into its surroundings, making it feel warmer.",
+      "why": "An exothermic reaction releases heat energy into the surroundings, making it feel warmer.",
       "fresh": false
     },
     {
       "id": "T5",
       "phase": "steady",
       "subject": "PDHPE",
-      "prompt": "Why do fast food ads often show meals shared with friends?",
-      "answer": "To link food with fun",
-      "why": "Showing meals shared with friends links the food to positive social feelings, making it more appealing regardless of its nutrition.",
+      "prompt": "Why does a 'limited time only' label on a snack encourage people to buy it?",
+      "answer": "It creates urgency to buy",
+      "why": "Limited-time labels create a fear of missing out, pushing shoppers to buy quickly rather than think it through.",
       "options": [
-        "To link food with fun",
-        "To show nutrition facts",
-        "To list ingredients",
-        "To show cooking steps"
+        "It creates urgency to buy",
+        "It proves it's healthier",
+        "It shows the price is fixed",
+        "It lists the ingredients"
       ],
       "fresh": false
     },
@@ -355,14 +355,14 @@
       "id": "T6",
       "phase": "steady",
       "subject": "PDHPE",
-      "prompt": "On a nutrition label, which nutrient is often linked to high blood pressure?",
-      "answer": "Sodium",
-      "why": "Sodium, found in salt, is linked to high blood pressure when eaten in excess, so labels highlight it for health checks.",
+      "prompt": "On a nutrition label, which column lets you fairly compare two different brands?",
+      "answer": "Per 100g",
+      "why": "The per 100g column uses the same fixed amount for every product, so it lets you compare brands fairly even if their serving sizes differ.",
       "options": [
-        "Sodium",
-        "Fibre",
-        "Protein",
-        "Vitamin C"
+        "Per 100g",
+        "Per serving",
+        "Energy value",
+        "Serving size"
       ],
       "fresh": false
     },
@@ -370,7 +370,7 @@
       "id": "TB1",
       "phase": "teach",
       "subject": "PDHPE",
-      "prompt": "Explain how a marketing technique, like a celebrity endorsement, could lead a teenager to choose a less healthy snack even if they know a healthier option exists."
+      "prompt": "A snack ad shows a popular streamer eating it during a livestream. Explain how this could shape a teenager's food choice, even if the snack isn't a healthy option."
     }
   ]
 }
