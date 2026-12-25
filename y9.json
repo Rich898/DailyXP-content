@@ -1,15 +1,15 @@
 {
   "student": "y9",
-  "date": "2026-12-24",
-  "day": "THU",
-  "tag": "R22.4",
-  "title": "DailyXP · THU 2026-12-24",
+  "date": "2026-12-25",
+  "day": "FRI",
+  "tag": "R22.5 · BATTLEGROUND",
+  "title": "DailyXP · FRI 2026-12-25",
   "questions": [
     {
       "id": "S1",
       "phase": "speed",
-      "subject": "Science",
-      "prompt": "Burning wood in an open dish loses mass",
+      "subject": "Food Technology",
+      "prompt": "Choosing cereal because of its cartoon mascot",
       "block": {
         "label": "Swipe Sort",
         "hue": "#39A7DE",
@@ -18,17 +18,17 @@
         "cta": "Start swiping →"
       },
       "type": "swipe",
-      "left": "True",
-      "right": "False",
-      "answer": "False",
-      "why": "Mass only seems to disappear because gas escapes into the air; total mass (including the gas) is always conserved.",
+      "left": "Nutrition factor",
+      "right": "Marketing factor",
+      "answer": "Marketing factor",
+      "why": "A mascot is an advertising technique, not a nutritional reason — it's marketing, not food value, driving the choice.",
       "fresh": false
     },
     {
       "id": "S2",
       "phase": "speed",
-      "subject": "History",
-      "prompt": "The Nanjing Massacre had military strategy behind it",
+      "subject": "Food Technology",
+      "prompt": "Food repairing a cut on your skin",
       "block": {
         "label": "Swipe Sort",
         "hue": "#39A7DE",
@@ -37,235 +37,17 @@
         "cta": "Start swiping →"
       },
       "type": "swipe",
-      "left": "True",
-      "right": "False",
-      "answer": "True",
-      "why": "Japan's army wanted to crush Chinese resistance quickly and force a fast surrender, so the violence served a military goal, not just random cruelty.",
-      "fresh": false
-    },
-    {
-      "id": "S3",
-      "phase": "speed",
-      "subject": "Food Technology",
-      "prompt": "Religion never affects what a person eats",
-      "block": {
-        "label": "Swipe Sort",
-        "hue": "#39A7DE",
-        "icon": "⇆",
-        "sub": "Flick each card up into its bucket",
-        "cta": "Start swiping →"
-      },
-      "type": "swipe",
-      "left": "True",
-      "right": "False",
-      "answer": "False",
-      "why": "Religious rules often shape which foods people eat or avoid, so religion is a real factor in food selection.",
-      "fresh": false
-    },
-    {
-      "id": "S4",
-      "phase": "speed",
-      "subject": "Food Technology",
-      "prompt": "Food helps protect the body from illness",
-      "block": {
-        "label": "Swipe Sort",
-        "hue": "#39A7DE",
-        "icon": "⇆",
-        "sub": "Flick each card up into its bucket",
-        "cta": "Start swiping →"
-      },
-      "type": "swipe",
-      "left": "True",
-      "right": "False",
-      "answer": "True",
-      "why": "Vitamins and minerals in food support the immune system, so food helps protect the body from illness, not just provide energy.",
-      "fresh": false
-    },
-    {
-      "id": "S5",
-      "phase": "speed",
-      "subject": "Food Technology",
-      "prompt": "Which nutrient group does bread and pasta mainly belong to in a balanced diet?",
-      "block": {
-        "label": "Quick Recall",
-        "hue": "#16E08C",
-        "icon": "●",
-        "sub": "Four options, one answer — keep it fast",
-        "cta": "Keep going →"
-      },
-      "answer": "Carbohydrates",
-      "why": "Bread, pasta and rice are starchy carbohydrates, which should form a large part of a balanced diet for energy.",
-      "options": [
-        "Carbohydrates",
-        "Protein foods",
-        "Dairy foods",
-        "Fats and sugars"
-      ],
-      "fresh": false
-    },
-    {
-      "id": "S6",
-      "phase": "speed",
-      "subject": "Commerce",
-      "prompt": "For a promo video, choosing the music falls under which task?",
-      "block": {
-        "label": "Quick Recall",
-        "hue": "#16E08C",
-        "icon": "●",
-        "sub": "Four options, one answer — keep it fast",
-        "cta": "Keep going →"
-      },
-      "answer": "Content creation",
-      "why": "Music, script, and filming are all part of creating the actual video content, separate from business planning tasks.",
-      "options": [
-        "Content creation",
-        "Market analysis",
-        "Cash flow planning",
-        "SWOT analysis"
-      ],
-      "fresh": false
-    },
-    {
-      "id": "S7",
-      "phase": "speed",
-      "subject": "English",
-      "prompt": "At which Oxford college did Oscar Wilde study?",
-      "block": {
-        "label": "Quick Recall",
-        "hue": "#16E08C",
-        "icon": "●",
-        "sub": "Four options, one answer — keep it fast",
-        "cta": "Keep going →"
-      },
-      "answer": "Magdalen College",
-      "why": "Oscar Wilde studied Classics at Magdalen College, Oxford, after attending Trinity College Dublin.",
-      "options": [
-        "Magdalen College",
-        "Trinity College",
-        "King's College",
-        "Balliol College"
-      ],
-      "fresh": false
-    },
-    {
-      "id": "S8",
-      "phase": "speed",
-      "subject": "English",
-      "prompt": "In satire, what do we call a made-up society shown as perfect but actually mocking real ideas?",
-      "block": {
-        "label": "Quick Recall",
-        "hue": "#16E08C",
-        "icon": "●",
-        "sub": "Four options, one answer — keep it fast",
-        "cta": "Keep going →"
-      },
-      "answer": "Utopia",
-      "why": "Satirists often invent a seemingly ideal society, a utopia, to expose flaws in real-world beliefs or systems.",
-      "options": [
-        "Utopia",
-        "Soliloquy",
-        "Elegy",
-        "Sonnet"
-      ],
-      "fresh": true
-    },
-    {
-      "id": "S9",
-      "phase": "speed",
-      "subject": "Maths",
-      "prompt": "A triangle has a base of 24 cm and a height of 9 cm. What is its area?",
-      "block": {
-        "label": "Quick Recall",
-        "hue": "#16E08C",
-        "icon": "●",
-        "sub": "Four options, one answer — keep it fast",
-        "cta": "Keep going →"
-      },
-      "answer": "108 cm²",
-      "why": "Area = ½ × base × height = ½ × 24 × 9 = 108 cm². Halving is the step that's easy to skip when rushing.",
-      "options": [
-        "108 cm²",
-        "216 cm²",
-        "66 cm²",
-        "33 cm²"
-      ],
-      "fresh": false,
-      "repair": true
-    },
-    {
-      "id": "S10",
-      "phase": "speed",
-      "subject": "Maths",
-      "prompt": "A cuboid box is 6 cm long, 3 cm wide, and 2 cm high. What is its total surface area?",
-      "block": {
-        "label": "Scrub It",
-        "hue": "#B18CFF",
-        "icon": "⌫",
-        "sub": "Rub out the wrong answers with your finger",
-        "cta": "Start scrubbing →"
-      },
-      "answer": "72 cm²",
-      "why": "A cuboid has three pairs of matching faces: 6×3, 6×2, and 3×2. Doubling each and adding gives 36+24+12 = 72 cm² — forgetting to double one pair, or only adding one of each, gives the wrong totals shown here.",
-      "options": [
-        "72 cm²",
-        "36 cm²",
-        "60 cm²",
-        "96 cm²"
-      ],
-      "mode": "scrub",
-      "fresh": false
-    },
-    {
-      "id": "S11",
-      "phase": "speed",
-      "subject": "Geography",
-      "prompt": "What is it called when a person moves permanently from one country to settle in another?",
-      "block": {
-        "label": "Scrub It",
-        "hue": "#B18CFF",
-        "icon": "⌫",
-        "sub": "Rub out the wrong answers with your finger",
-        "cta": "Start scrubbing →"
-      },
-      "answer": "Migration",
-      "why": "Migration is the permanent movement of people from one country to live in another, unlike urbanisation which happens within a country.",
-      "options": [
-        "Migration",
-        "Urbanisation",
-        "Assimilation",
-        "Tourism"
-      ],
-      "mode": "scrub",
-      "fresh": false
-    },
-    {
-      "id": "S12",
-      "phase": "speed",
-      "subject": "History",
-      "prompt": "Which book did Hitler write while in prison after the Munich Putsch?",
-      "block": {
-        "label": "Scrub It",
-        "hue": "#B18CFF",
-        "icon": "⌫",
-        "sub": "Rub out the wrong answers with your finger",
-        "cta": "Start scrubbing →"
-      },
-      "answer": "Mein Kampf",
-      "why": "While imprisoned after the failed 1923 Putsch, Hitler wrote Mein Kampf, setting out his political ideas.",
-      "options": [
-        "Mein Kampf",
-        "The Third Reich",
-        "Triumph of the Will",
-        "My New Order"
-      ],
-      "mode": "scrub",
+      "left": "Growth & repair",
+      "right": "Energy only",
+      "answer": "Growth & repair",
+      "why": "Food provides materials for growth and repair of tissue, not just energy — healing a cut uses this function.",
       "fresh": false
     },
     {
       "id": "T1",
       "phase": "steady",
       "subject": "Maths",
-      "prompt": "A triangle has a base of 18 cm and a height of 4 cm. Slow down and work through it calmly: what is its area?",
+      "prompt": "A triangle has a base of 17 cm and a height of 9 cm. Slow down and work through it step by step: what is its area?",
       "block": {
         "label": "Numeric",
         "hue": "#14C7C7",
@@ -274,34 +56,90 @@
         "cta": "Start →"
       },
       "type": "numeric",
-      "answer": 36,
+      "answer": 76.5,
       "calc": false,
       "pre": "",
       "post": " cm²",
-      "why": "Area = ½ × base × height = ½ × 18 × 4 = 36 cm². Say the formula before multiplying to avoid rushing past the halving step.",
+      "why": "Area = ½ × base × height = ½ × 17 × 9 = 76.5 cm². Say '½ ×' before you multiply so you don't forget to halve.",
       "fresh": false
     },
     {
       "id": "T2",
       "phase": "steady",
-      "subject": "English",
-      "prompt": "From a while back — in Lord of the Flies, which boy is killed first: Piggy or Simon?",
-      "answer": "Simon",
-      "why": "Simon is killed first, mistaken for the beast during the boys' frenzied ritual dance; Piggy is killed later when Roger rolls the boulder onto him.",
-      "options": [
-        "Simon",
-        "Piggy",
-        "Ralph",
-        "Jack"
+      "subject": "Science",
+      "prompt": "In a sealed flask, 18g of reactants react completely. What is the mass of the products?",
+      "block": {
+        "label": "Short Answer",
+        "hue": "#E0559B",
+        "icon": "✎",
+        "sub": "Type it — spelling never counts",
+        "cta": "Start →"
+      },
+      "type": "text",
+      "accept": [
+        "18g",
+        "18",
+        "18 grams"
       ],
-      "fresh": false,
-      "throwback": true
+      "why": "Mass is conserved in a closed system — the total mass of products always equals the total mass of reactants.",
+      "fresh": false
     },
     {
       "id": "T3",
       "phase": "steady",
       "subject": "Science",
-      "prompt": "What is the name for the starting substances in a chemical reaction, before they react?",
+      "prompt": "If a reaction gives off a smell or releases energy as light, what has just happened?",
+      "block": {
+        "label": "Short Answer",
+        "hue": "#E0559B",
+        "icon": "✎",
+        "sub": "Type it — spelling never counts",
+        "cta": "Start →"
+      },
+      "type": "text",
+      "accept": [
+        "chemical reaction",
+        "reaction",
+        "chemical change"
+      ],
+      "why": "Light or a new smell being given off are both signs that a chemical reaction has taken place, since new substances with new properties are forming.",
+      "fresh": false
+    },
+    {
+      "id": "T4",
+      "phase": "steady",
+      "subject": "PDHPE",
+      "prompt": "A snack ad shows a popular athlete enjoying the product after winning. What is this marketing technique called?",
+      "answer": "Celebrity endorsement",
+      "why": "Using a famous athlete to promote a product is celebrity endorsement — it makes people associate the snack with success, not with its actual health value.",
+      "options": [
+        "Celebrity endorsement",
+        "Nutritional labelling",
+        "Price discount",
+        "Product placement"
+      ],
+      "fresh": false
+    },
+    {
+      "id": "T5",
+      "phase": "steady",
+      "subject": "PDHPE",
+      "prompt": "On a nutrition label, which nutrient is often linked to high blood pressure if eaten too much?",
+      "answer": "Sodium",
+      "why": "Sodium (salt) raises blood pressure when eaten in excess, which is why labels flag it — fibre, protein, and vitamin C don't have this effect.",
+      "options": [
+        "Sodium",
+        "Fibre",
+        "Protein",
+        "Vitamin C"
+      ],
+      "fresh": false
+    },
+    {
+      "id": "T6",
+      "phase": "steady",
+      "subject": "Science",
+      "prompt": "What do we call the starting substances in a chemical reaction, before they react?",
       "block": {
         "label": "Short Answer",
         "hue": "#E0559B",
@@ -314,63 +152,29 @@
         "reactants",
         "reactant"
       ],
-      "why": "Reactants are the substances you begin with; they are used up to form the new products.",
+      "why": "Reactants are the substances present before the reaction — they're used up to form the products.",
       "fresh": false
     },
     {
-      "id": "T4",
-      "phase": "steady",
-      "subject": "Science",
-      "prompt": "What do we call it when a chemical reaction gives off heat and feels warm?",
-      "block": {
-        "label": "Short Answer",
-        "hue": "#E0559B",
-        "icon": "✎",
-        "sub": "Type it — spelling never counts",
-        "cta": "Start →"
-      },
-      "type": "text",
-      "accept": [
-        "exothermic"
-      ],
-      "why": "An exothermic reaction releases heat energy into the surroundings, making it feel warmer.",
-      "fresh": false
-    },
-    {
-      "id": "T5",
+      "id": "T7",
       "phase": "steady",
       "subject": "PDHPE",
-      "prompt": "Why does a 'limited time only' label on a snack encourage people to buy it?",
-      "answer": "It creates urgency to buy",
-      "why": "Limited-time labels create a fear of missing out, pushing shoppers to buy quickly rather than think it through.",
+      "prompt": "Which factor most directly limits a teen's healthy food choices?",
+      "answer": "Low weekly budget",
+      "why": "Budget is a direct, practical barrier — cheaper foods are often more processed and less nutritious, so cost limits real options, unlike taste or tiredness which only influence preference.",
       "options": [
-        "It creates urgency to buy",
-        "It proves it's healthier",
-        "It shows the price is fixed",
-        "It lists the ingredients"
-      ],
-      "fresh": false
-    },
-    {
-      "id": "T6",
-      "phase": "steady",
-      "subject": "PDHPE",
-      "prompt": "On a nutrition label, which column lets you fairly compare two different brands?",
-      "answer": "Per 100g",
-      "why": "The per 100g column uses the same fixed amount for every product, so it lets you compare brands fairly even if their serving sizes differ.",
-      "options": [
-        "Per 100g",
-        "Per serving",
-        "Energy value",
-        "Serving size"
+        "Low weekly budget",
+        "Liking sweet flavours",
+        "Watching food ads",
+        "Feeling tired after school"
       ],
       "fresh": false
     },
     {
       "id": "TB1",
       "phase": "teach",
-      "subject": "PDHPE",
-      "prompt": "A snack ad shows a popular streamer eating it during a livestream. Explain how this could shape a teenager's food choice, even if the snack isn't a healthy option."
+      "subject": "Food Technology",
+      "prompt": "A friend says 'food selection' just means choosing what to buy at the shop. Explain what's missing from this idea, and name at least two other real factors that shape what people actually eat."
     }
   ]
 }
