@@ -1,15 +1,15 @@
 {
   "student": "t1",
-  "date": "2026-12-18",
+  "date": "2026-12-25",
   "day": "FRI",
-  "tag": "T21.5 · BATTLEGROUND",
-  "title": "DailyXP · FRI 2026-12-18",
+  "tag": "T22.5 · BATTLEGROUND",
+  "title": "DailyXP · FRI 2026-12-25",
   "questions": [
     {
       "id": "S1",
       "phase": "speed",
       "subject": "Visual Arts",
-      "prompt": "Paint Like a Beast used fine detail brushes for smooth photo-realism",
+      "prompt": "Paint Like a Beast used fine detail brushes for crisp outlines",
       "block": {
         "label": "Swipe Sort",
         "hue": "#39A7DE",
@@ -21,14 +21,14 @@
       "left": "True",
       "right": "False",
       "answer": "False",
-      "why": "False — the project used bold, loose brushwork and tools like sponges and rags to capture texture and movement, not precise photo-realistic detail.",
+      "why": "False — the activities deliberately avoided fine detail brushes, favouring bold, loose brushwork and tools like sponges and rags to build texture and movement instead of crisp outlines.",
       "fresh": false
     },
     {
       "id": "S2",
       "phase": "speed",
       "subject": "History",
-      "prompt": "The emperor held more real power than the shogun",
+      "prompt": "A daimyo could appoint a shogun",
       "block": {
         "label": "Swipe Sort",
         "hue": "#39A7DE",
@@ -40,21 +40,21 @@
       "left": "True",
       "right": "False",
       "answer": "False",
-      "why": "False — the shogun held the real military and political power, while the emperor remained a ceremonial figurehead.",
+      "why": "False — it was the shogun who appointed and controlled daimyo, not the other way round; power flowed downward from the shogun.",
       "fresh": false
     },
     {
       "id": "T1",
       "phase": "steady",
       "subject": "English",
-      "prompt": "Who does Lord Capulet tell Tybalt to leave alone at the party?",
-      "answer": "Romeo",
-      "why": "Capulet orders Tybalt to leave Romeo alone at the feast, refusing to let him start a fight as an uninvited guest.",
+      "prompt": "In Act 1 Scene 5, what does Lord Capulet tell Tybalt to do about Romeo?",
+      "answer": "Leave him alone",
+      "why": "Capulet insists Romeo be left alone at the feast, praising his good reputation and refusing to let Tybalt start trouble in his house — showing Capulet valuing peace and hospitality over the feud, unlike the hot-headed Tybalt.",
       "options": [
-        "Romeo",
-        "Benvolio",
-        "Mercutio",
-        "Paris"
+        "Leave him alone",
+        "Throw him out",
+        "Challenge him to a duel",
+        "Report him to the Prince"
       ],
       "fresh": false
     },
@@ -62,14 +62,14 @@
       "id": "T2",
       "phase": "steady",
       "subject": "Music",
-      "prompt": "In C–Am–F–G, which chord sits immediately after Am in the sequence?",
-      "answer": "F",
-      "why": "The progression runs C then Am then F then G, so F is the chord straight after Am.",
+      "prompt": "In C–Am–F–G, which chord is built on the fifth scale degree?",
+      "answer": "G",
+      "why": "G is the fifth note of the C major scale, making it the 'V' chord, which creates tension that pulls the progression back home to C.",
       "options": [
-        "F",
         "G",
         "C",
-        "Am"
+        "Am",
+        "F"
       ],
       "fresh": false
     },
@@ -77,14 +77,14 @@
       "id": "T3",
       "phase": "steady",
       "subject": "Visual Arts",
-      "prompt": "In 'Paint Like a Beast', what finish did students deliberately avoid in their animal paintings?",
-      "answer": "Smooth photo-realism",
-      "why": "The activities pushed students toward bold, loose, textured brushwork, not smooth, exact, photo-realistic finishes — precision and fine detail were deliberately avoided.",
+      "prompt": "In Paint Like a Beast, what colour approach did students mostly take?",
+      "answer": "Bold, expressive colour choices",
+      "why": "Students used bold, expressive colour choices to express energy and mood, rather than sticking to realistic or muted natural tones.",
       "options": [
-        "Smooth photo-realism",
-        "Bold, visible texture",
-        "Loose, expressive strokes",
-        "Thick layered paint"
+        "Bold, expressive colour choices",
+        "Strict black-and-white only",
+        "Realistic natural colours",
+        "One single colour per animal"
       ],
       "fresh": false
     },
@@ -92,7 +92,7 @@
       "id": "T4",
       "phase": "steady",
       "subject": "History",
-      "prompt": "Order these roles in Japan's feudal system, from most power to least",
+      "prompt": "Order these roles in Japan's feudal system by how much military obedience they owed upward, from most to least",
       "block": {
         "label": "Drag It",
         "hue": "#FFB800",
@@ -102,21 +102,21 @@
       },
       "type": "order",
       "sequence": [
-        "Shogun",
-        "Daimyo",
         "Samurai",
-        "Peasants"
+        "Daimyo",
+        "Shogun",
+        "Emperor"
       ],
-      "top": "Most power",
-      "bot": "Least power",
-      "why": "The Shogun held supreme military rule, Daimyo controlled regional land under him, Samurai served the Daimyo as warriors, and Peasants farmed the land with the least power.",
+      "top": "Most obedience owed",
+      "bot": "Least obedience owed",
+      "why": "Samurai owed direct military service to their daimyo, daimyo owed loyalty and troops to the shogun, the shogun held real power and answered only nominally upward, and the emperor commanded no one militarily, holding ceremonial status only.",
       "fresh": false
     },
     {
       "id": "T5",
       "phase": "steady",
       "subject": "History",
-      "prompt": "Order these stages of judging how significant a historical change was, from first to last",
+      "prompt": "Order these stages of tracing continuity and change over a long period, from earliest focus to latest",
       "block": {
         "label": "Drag It",
         "hue": "#FFB800",
@@ -126,28 +126,28 @@
       },
       "type": "order",
       "sequence": [
-        "Describe what changed",
-        "Compare to life before",
-        "Assess how many people were affected",
-        "Decide how long the effects lasted"
+        "Identify the starting point",
+        "Note what stayed the same",
+        "Note what changed",
+        "Explain why change happened"
       ],
-      "top": "First",
-      "bot": "Last",
-      "why": "To judge significance, first describe the change, compare it to before, check how widely it was felt, then weigh how long-lasting its effects were.",
+      "top": "Earliest",
+      "bot": "Latest",
+      "why": "Tracing continuity and change starts by fixing a starting point, then noting what stayed the same, then what changed, and finally explaining why — building the explanation step by step.",
       "fresh": false
     },
     {
       "id": "T6",
       "phase": "steady",
       "subject": "English",
-      "prompt": "In Act 1 Scene 1, what punishment does Prince Escalus threaten for future street fighting?",
-      "answer": "Death",
-      "why": "Prince Escalus warns that if the feuding families disturb the peace again, those responsible will be put to death — showing how serious the civil unrest has become.",
+      "prompt": "In the Prologue, what does the Chorus reveal about Romeo and Juliet?",
+      "answer": "They will die",
+      "why": "The Prologue calls them 'star-crossed lovers' and tells the audience upfront that they will die, creating dramatic irony for the rest of the play.",
       "options": [
-        "Death",
-        "Exile",
-        "A heavy fine",
-        "Imprisonment"
+        "They will die",
+        "They will marry happily",
+        "They will move away",
+        "They will reconcile the families peacefully"
       ],
       "fresh": false
     },
@@ -155,14 +155,14 @@
       "id": "T7",
       "phase": "steady",
       "subject": "English",
-      "prompt": "Roughly what years did Shakespeare live, from birth to death?",
-      "answer": "1564 to 1616",
-      "why": "Shakespeare was born in 1564 and died in 1616, placing his life and writing firmly in the Elizabethan and Jacobean eras.",
+      "prompt": "What acting company did Shakespeare belong to?",
+      "answer": "The Lord Chamberlain's Men",
+      "why": "Shakespeare was a member and shareholder of The Lord Chamberlain's Men, the acting company that performed his plays, later renamed The King's Men.",
       "options": [
-        "1564 to 1616",
-        "1500 to 1550",
-        "1600 to 1650",
-        "1450 to 1500"
+        "The Lord Chamberlain's Men",
+        "The King's Players",
+        "The Globe Actors",
+        "The Royal Shakespeare Company"
       ],
       "fresh": false
     },
